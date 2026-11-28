@@ -754,6 +754,7 @@
 
     .cad-field input[type="text"],
     .cad-field input[type="tel"],
+    .cad-field input[type="email"],
     .cad-field select,
     .cad-field textarea {
       width: 100%;
@@ -1262,6 +1263,11 @@
             <input type="tel" id="parentPhone" placeholder="Ex. 01 97 00 00 00" required>
           </div>
 
+          <div class="cad-field">
+            <label for="parentEmail">Adresse e-mail (facultatif)</label>
+            <input type="email" id="parentEmail" placeholder="Ex. mireille.agossa@gmail.com" autocomplete="email">
+          </div>
+
           <div class="cad-field-row">
             <div class="cad-field">
               <label for="parentCity">Ville</label>
@@ -1436,6 +1442,11 @@
           <div class="cad-field">
             <label for="whatsapp">Numéro WhatsApp</label>
             <input type="tel" id="whatsapp" placeholder="Ex. 01 97 00 00 00" required>
+          </div>
+
+          <div class="cad-field">
+            <label for="tutorEmail">Adresse e-mail</label>
+            <input type="email" id="tutorEmail" placeholder="Ex. koffi.mensah@gmail.com" autocomplete="email" required>
           </div>
 
           <div class="cad-field">
@@ -2002,6 +2013,10 @@
         });
       }
 
+      function isValidEmail(val) {
+        return /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val);
+      }
+
       parentForm.addEventListener('submit', async e => {
         e.preventDefault();
         const submitBtn = parentForm.querySelector('button[type="submit"]');
@@ -2009,6 +2024,7 @@
 
         const name = document.getElementById('parentFullName').value.trim();
         const phone = document.getElementById('parentPhone').value.trim();
+        const parentEmail = document.getElementById('parentEmail').value.trim();
         const city = document.getElementById('parentCity').value;
         const dist = document.getElementById('parentDistrict').value.trim();
         const cls = document.getElementById('childClass').value;
@@ -2026,6 +2042,12 @@
         if (!name || !phone || !city || !dist || !cls || !budgetChoice) {
           parentFormError.textContent = 'Merci de renseigner votre nom, téléphone, ville, quartier exact, classe de l’enfant et budget.';
           parentFormError.hidden = false;
+          return;
+        }
+        if (parentEmail && !isValidEmail(parentEmail)) {
+          parentFormError.textContent = 'Merci de saisir une adresse e-mail valide (ou laissez le champ vide).';
+          parentFormError.hidden = false;
+          document.getElementById('parentEmail').focus();
           return;
         }
         if (days.length === 0) {
@@ -2081,6 +2103,7 @@
             type: 'parent',
             name,
             phone,
+            email: parentEmail,
             city: cityLabel,
             district: dist,
             childClass: cls,
@@ -2215,14 +2238,21 @@
 
         const fullName = document.getElementById('fullName').value.trim();
         const whatsapp = document.getElementById('whatsapp').value.trim();
+        const tutorEmail = document.getElementById('tutorEmail').value.trim();
         const city = document.getElementById('city').value;
         const level = document.getElementById('level').value;
         const rate = document.getElementById('rate').value.trim();
         const presentation = document.getElementById('presentation').value.trim();
 
-        if (!fullName || !whatsapp || !city || !level || !rate || !presentation) {
-          formError.textContent = 'Merci de remplir tous les champs, y compris votre présentation.';
+        if (!fullName || !whatsapp || !tutorEmail || !city || !level || !rate || !presentation) {
+          formError.textContent = 'Merci de remplir tous les champs, y compris votre adresse e-mail et votre présentation.';
           formError.hidden = false;
+          return;
+        }
+        if (!isValidEmail(tutorEmail)) {
+          formError.textContent = 'Merci de saisir une adresse e-mail valide.';
+          formError.hidden = false;
+          document.getElementById('tutorEmail').focus();
           return;
         }
 
@@ -2245,6 +2275,7 @@
             type: 'repetiteur',
             fullName,
             whatsapp,
+            email: tutorEmail,
             city: cityLabel,
             level,
             rate: formatRate(rate),
