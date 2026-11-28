@@ -1,0 +1,2320 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="COURS À DOMICILE — Mise en relation entre parents d'élèves et répétiteurs de maison vérifiés à Cotonou et Abomey-Calavi (Bénin).">
+  <meta name="theme-color" content="#0F2942">
+  <title>COURS À DOMICILE — Cotonou &amp; Calavi</title>
+  <style>
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      margin: 0;
+      padding: 0;
+      background-color: #F6F8FA;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    [hidden] {
+      display: none !important;
+    }
+
+    button {
+      font-family: inherit;
+    }
+
+    /* Charte graphique COURS À DOMICILE */
+    .cad-page {
+      --cad-navy: #0F2942;
+      --cad-navy-800: #1A3C5E;
+      --cad-navy-100: #EBF1F7;
+      --cad-cta: #16794B;
+      --cad-cta-dark: #11623D;
+      --cad-cta-border: #0E5333;
+      --cad-emerald-100: #E6F4EC;
+      --cad-emerald-700: #13633D;
+      --cad-bg: #F6F8FA;
+      --cad-text: #0F2235;
+      --cad-muted: #475569;
+      --cad-subtle: #64748B;
+      --cad-border: #E2E8F0;
+      --cad-border-strong: #CBD5E1;
+
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Inter, sans-serif;
+      font-size: 15px;
+      line-height: 1.55;
+      color: var(--cad-text);
+      background-color: var(--cad-bg);
+    }
+
+    .cad-page *, .cad-page *::before, .cad-page *::after {
+      box-sizing: border-box;
+    }
+
+    .cad-container {
+      width: 100%;
+      max-width: 1040px;
+      margin: 0 auto;
+      padding-inline: 18px;
+    }
+
+    /* ======================================================================
+       HERO
+       ====================================================================== */
+    .cad-hero {
+      background: #FFFFFF;
+      border-bottom: 1px solid var(--cad-border);
+      padding-block: 28px 32px;
+    }
+
+    .cad-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: #F1F5F9;
+      color: var(--cad-navy);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      margin-bottom: 14px;
+    }
+
+    .cad-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--cad-cta);
+      flex-shrink: 0;
+    }
+
+    .cad-hero h1 {
+      margin: 0 0 12px;
+      font-size: 26px;
+      font-weight: 800;
+      color: var(--cad-navy);
+      letter-spacing: -0.02em;
+      line-height: 1.18;
+      max-width: 24ch;
+    }
+
+    .cad-hero-lead {
+      margin: 0 0 20px;
+      font-size: 15px;
+      color: var(--cad-muted);
+      max-width: 60ch;
+    }
+
+    .cad-hero-actions {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 10px;
+      margin-bottom: 24px;
+    }
+
+    .cad-trust-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+      padding-top: 20px;
+      border-top: 1px solid var(--cad-border);
+      margin: 0;
+      padding-left: 0;
+      list-style: none;
+    }
+
+    .cad-trust-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+    }
+
+    .cad-trust-icon {
+      width: 34px;
+      height: 34px;
+      border-radius: 9px;
+      background: var(--cad-emerald-100);
+      color: var(--cad-emerald-700);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    .cad-trust-item strong {
+      display: block;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--cad-navy);
+      line-height: 1.25;
+    }
+
+    .cad-trust-item span {
+      display: block;
+      font-size: 13px;
+      color: var(--cad-muted);
+      margin-top: 2px;
+    }
+
+    /* ======================================================================
+       BOUTONS
+       ====================================================================== */
+    .cad-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 48px;
+      padding: 12px 18px;
+      border-radius: 10px;
+      border: 1px solid transparent;
+      font-weight: 700;
+      font-size: 15px;
+      cursor: pointer;
+      transition: background-color 0.16s ease, transform 0.12s ease, border-color 0.16s ease;
+    }
+
+    .cad-btn:active { transform: translateY(1px); }
+
+    .cad-btn-cta {
+      background: linear-gradient(180deg, var(--cad-cta) 0%, var(--cad-cta-dark) 100%);
+      color: #FFFFFF;
+      border-color: var(--cad-cta-border);
+      box-shadow: 0 8px 20px -6px rgba(17, 98, 61, 0.42);
+    }
+
+    .cad-btn-cta:hover {
+      background: linear-gradient(180deg, #136B42 0%, #0E5333 100%);
+    }
+
+    .cad-btn-navy {
+      background: var(--cad-navy);
+      color: #FFFFFF;
+      border-color: var(--cad-navy);
+    }
+
+    .cad-btn-navy:hover {
+      background: var(--cad-navy-800);
+    }
+
+    .cad-btn-secondary {
+      background: #FFFFFF;
+      color: var(--cad-navy);
+      border-color: var(--cad-border-strong);
+    }
+
+    .cad-btn-secondary:hover {
+      background: #F8FAFC;
+      border-color: var(--cad-navy);
+    }
+
+    .cad-btn-sm {
+      min-height: 40px;
+      padding: 8px 14px;
+      font-size: 13.5px;
+    }
+
+    .cad-btn-lg { min-height: 50px; font-size: 15px; }
+    .cad-btn-full { width: 100%; }
+
+    .cad-close-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      min-height: 36px;
+      padding: 6px 12px;
+      border-radius: 8px;
+      border: 1px solid var(--cad-border);
+      background: #FFFFFF;
+      color: var(--cad-muted);
+      font-size: 13px;
+      font-weight: 600;
+      cursor: pointer;
+      flex-shrink: 0;
+      transition: border-color 0.15s ease, color 0.15s ease, background-color 0.15s ease;
+    }
+
+    .cad-close-btn:hover {
+      border-color: var(--cad-border-strong);
+      color: var(--cad-navy);
+      background: #F8FAFC;
+    }
+
+    /* ======================================================================
+       SECTIONS & CARTES
+       ====================================================================== */
+    .cad-main {
+      flex: 1;
+      padding-block: 24px 40px;
+      display: flex;
+      flex-direction: column;
+      gap: 24px;
+    }
+
+    .cad-section-title {
+      margin: 0 0 6px;
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--cad-navy);
+      letter-spacing: -0.02em;
+    }
+
+    .cad-section-sub {
+      margin: 0 0 16px;
+      font-size: 14px;
+      color: var(--cad-muted);
+    }
+
+    /* Comment ça marche (3 étapes) */
+    .cad-steps-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .cad-step-card {
+      background: #FFFFFF;
+      border: 1px solid var(--cad-border);
+      border-radius: 14px;
+      padding: 18px;
+      box-shadow: 0 2px 8px rgba(15, 41, 66, 0.03);
+    }
+
+    .cad-step-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--cad-navy);
+      color: #FFFFFF;
+      font-size: 13px;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+
+    .cad-step-card h3 {
+      margin: 0 0 6px;
+      font-size: 15.5px;
+      font-weight: 700;
+      color: var(--cad-navy);
+    }
+
+    .cad-step-card p {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--cad-muted);
+      line-height: 1.5;
+    }
+
+    /* Carte générique (Répétiteurs & Formulaires) */
+    .cad-card {
+      background: #FFFFFF;
+      border: 1px solid var(--cad-border);
+      border-radius: 16px;
+      padding: 20px;
+      box-shadow: 0 2px 8px rgba(15, 41, 66, 0.04);
+      transition: box-shadow 0.3s ease, border-color 0.3s ease;
+    }
+
+    .cad-card.is-highlighted {
+      border-color: var(--cad-cta);
+      box-shadow: 0 0 0 3px rgba(22, 121, 75, 0.16);
+    }
+
+    .cad-form-wrap {
+      max-width: 720px;
+      width: 100%;
+      margin-inline: auto;
+    }
+
+    .cad-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 16px;
+    }
+
+    .cad-head-left {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      min-width: 0;
+    }
+
+    .cad-head h2 {
+      margin: 0;
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--cad-navy);
+      line-height: 1.25;
+    }
+
+    .cad-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 5px;
+      align-self: flex-start;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--cad-emerald-700);
+      background: var(--cad-emerald-100);
+      padding: 4px 10px;
+      border-radius: 999px;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+
+    .cad-badge-navy {
+      color: var(--cad-navy);
+      background: var(--cad-navy-100);
+    }
+
+    /* Répétiteurs vérifiés (liste réelle + état vide) */
+    .cad-tutors-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+
+    .cad-tutor-card {
+      background: #FFFFFF;
+      border: 1px solid var(--cad-border);
+      border-radius: 14px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      min-width: 0;
+      box-shadow: 0 2px 6px rgba(15, 41, 66, 0.03);
+    }
+
+    .cad-tutor-top {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .cad-avatar {
+      width: 44px;
+      height: 44px;
+      border-radius: 11px;
+      background: var(--cad-navy-100);
+      color: var(--cad-navy);
+      font-weight: 800;
+      font-size: 15px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      overflow: hidden;
+      border: 1px solid var(--cad-border);
+    }
+
+    .cad-avatar img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .cad-photo-upload {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      padding: 12px;
+      border: 1px dashed var(--cad-border-strong);
+      border-radius: 10px;
+      background: #F8FAFC;
+    }
+
+    .cad-photo-preview {
+      width: 56px;
+      height: 56px;
+      border-radius: 12px;
+      background: var(--cad-navy-100);
+      color: var(--cad-navy);
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      overflow: hidden;
+      border: 1px solid var(--cad-border);
+    }
+
+    .cad-photo-preview img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    .cad-photo-controls {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      min-width: 0;
+      flex: 1;
+    }
+
+    .cad-photo-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .cad-file-label {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      min-height: 38px;
+      padding: 7px 13px;
+      border-radius: 8px;
+      border: 1px solid var(--cad-border-strong);
+      background: #FFFFFF;
+      color: var(--cad-navy);
+      font-size: 13.5px;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .cad-file-label:hover {
+      border-color: var(--cad-navy);
+      background: #F1F5F9;
+    }
+
+    .cad-file-input {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip: rect(0 0 0 0);
+      white-space: nowrap;
+    }
+
+    .cad-tutor-id {
+      min-width: 0;
+      flex: 1;
+    }
+
+    .cad-tutor-name-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .cad-tutor-name {
+      margin: 0;
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--cad-navy);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .cad-tutor-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      padding-block: 10px;
+      border-block: 1px solid var(--cad-border);
+      font-size: 13.5px;
+      color: var(--cad-muted);
+      min-width: 0;
+    }
+
+    .cad-tutor-meta > div {
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .cad-tutor-meta strong {
+      color: var(--cad-text);
+      font-weight: 600;
+    }
+
+    .cad-tutor-bio-wrap {
+      height: 84px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      gap: 4px;
+      overflow: hidden;
+    }
+
+    .cad-tutor-bio {
+      margin: 0;
+      font-size: 13.5px;
+      color: var(--cad-muted);
+      line-height: 1.48;
+      display: -webkit-box;
+      -webkit-line-clamp: 3;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+      word-break: break-word;
+      overflow-wrap: anywhere;
+    }
+
+    .cad-read-more {
+      align-self: flex-start;
+      border: none;
+      background: transparent;
+      padding: 0;
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--cad-navy);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      cursor: pointer;
+    }
+
+    .cad-read-more:hover {
+      color: var(--cad-cta);
+    }
+
+    /* Fenêtre sobre pour lire la présentation complète */
+    .cad-modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      background: rgba(15, 41, 66, 0.55);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 18px;
+    }
+
+    .cad-modal-card {
+      width: 100%;
+      max-width: 520px;
+      max-height: 85vh;
+      overflow-y: auto;
+      background: #FFFFFF;
+      border: 1px solid var(--cad-border);
+      border-radius: 16px;
+      padding: 22px;
+      box-shadow: 0 20px 50px rgba(15, 41, 66, 0.22);
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .cad-modal-bio {
+      margin: 0;
+      font-size: 14.5px;
+      color: var(--cad-text);
+      line-height: 1.6;
+      white-space: pre-line;
+      word-break: break-word;
+      overflow-wrap: anywhere;
+    }
+
+    .cad-empty {
+      background: #F8FAFC;
+      border: 1px dashed var(--cad-border-strong);
+      border-radius: 12px;
+      padding: 24px 18px;
+      text-align: center;
+    }
+
+    .cad-empty-icon {
+      width: 46px;
+      height: 46px;
+      margin: 0 auto 12px;
+      border-radius: 12px;
+      background: #FFFFFF;
+      border: 1px solid var(--cad-border);
+      color: var(--cad-navy);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .cad-empty-title {
+      margin: 0 0 6px;
+      font-weight: 700;
+      font-size: 15.5px;
+      color: var(--cad-navy);
+    }
+
+    .cad-empty-text {
+      margin: 0 auto 18px;
+      font-size: 14px;
+      color: var(--cad-muted);
+      max-width: 46ch;
+    }
+
+    .cad-empty-actions {
+      max-width: 280px;
+      margin: 0 auto;
+    }
+
+    /* ======================================================================
+       FORMULAIRES
+       ====================================================================== */
+    .cad-selected-tutor {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      padding: 11px 13px;
+      margin-bottom: 14px;
+      border-radius: 10px;
+      background: var(--cad-emerald-100);
+      border: 1px solid #B7DEC9;
+      border-left: 4px solid var(--cad-cta);
+      font-size: 13.5px;
+      color: var(--cad-navy);
+    }
+
+    .cad-selected-tutor strong {
+      display: block;
+      font-size: 14px;
+      color: var(--cad-navy);
+    }
+
+    .cad-selected-tutor span {
+      display: block;
+      font-size: 12.5px;
+      color: var(--cad-emerald-700);
+    }
+
+    .cad-clear-tutor {
+      border: none;
+      background: transparent;
+      color: var(--cad-muted);
+      font-size: 12.5px;
+      font-weight: 600;
+      text-decoration: underline;
+      padding: 4px 6px;
+      cursor: pointer;
+      flex-shrink: 0;
+    }
+
+    .cad-clear-tutor:hover {
+      color: var(--cad-navy);
+    }
+
+    .cad-field {
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      margin-bottom: 13px;
+    }
+
+    .cad-field-row {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 0;
+    }
+
+    .cad-fieldset {
+      border: none;
+      padding: 0;
+      margin: 0 0 13px;
+      min-width: 0;
+      width: 100%;
+    }
+
+    .cad-field label,
+    .cad-legend {
+      font-size: 13.5px;
+      font-weight: 600;
+      color: var(--cad-navy);
+      padding: 0;
+    }
+
+    .cad-legend { margin-bottom: 6px; }
+
+    .cad-hint {
+      font-size: 12.5px;
+      color: var(--cad-subtle);
+      line-height: 1.4;
+    }
+
+    .cad-field input[type="text"],
+    .cad-field input[type="tel"],
+    .cad-field select,
+    .cad-field textarea {
+      width: 100%;
+      min-height: 46px;
+      padding: 10px 12px;
+      border: 1px solid var(--cad-border-strong);
+      border-radius: 10px;
+      background: #FFFFFF;
+      font-family: inherit;
+      font-size: 16px;
+      color: var(--cad-text);
+    }
+
+    .cad-field textarea {
+      min-height: 150px;
+      padding: 12px 14px;
+      line-height: 1.55;
+      resize: vertical;
+    }
+
+    .cad-field input:focus,
+    .cad-field select:focus,
+    .cad-field textarea:focus {
+      outline: none;
+      border-color: var(--cad-navy);
+      box-shadow: 0 0 0 3px rgba(15, 41, 66, 0.1);
+    }
+
+    .cad-schedule-block {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      margin-top: 6px;
+      min-width: 0;
+      width: 100%;
+    }
+
+    .cad-schedule-block:first-of-type { margin-top: 2px; }
+
+    .cad-sub-label {
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--cad-muted);
+    }
+
+    .cad-days-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+      width: 100%;
+    }
+
+    .cad-moment-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+      width: 100%;
+    }
+
+    .cad-slot-chip {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+      width: 100%;
+      min-height: 44px;
+      padding: 9px 10px;
+      border: 1px solid var(--cad-border-strong);
+      border-radius: 10px;
+      background: #FFFFFF;
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--cad-text);
+      cursor: pointer;
+    }
+
+    .cad-slot-chip span {
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .cad-slot-compact {
+      min-height: 40px;
+      padding: 8px 10px;
+      font-size: 13.5px;
+    }
+
+    .cad-slot-chip:has(input:checked) {
+      border-color: var(--cad-cta);
+      background: var(--cad-emerald-100);
+      color: var(--cad-navy);
+      font-weight: 600;
+    }
+
+    .cad-slot-chip input[type="checkbox"] {
+      width: 17px;
+      height: 17px;
+      accent-color: var(--cad-cta);
+      margin: 0;
+      flex-shrink: 0;
+    }
+
+    .cad-time-fields {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      margin-top: 10px;
+    }
+
+    .cad-time-fields:not(:has(.cad-time-field:not([hidden]))) {
+      display: none;
+    }
+
+    .cad-time-field { margin-bottom: 0; }
+
+    .cad-consent {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      padding: 11px 12px;
+      margin-bottom: 13px;
+      border-radius: 10px;
+      background: #F8FAFC;
+      border: 1px solid var(--cad-border);
+      font-size: 13.5px;
+      line-height: 1.45;
+      color: var(--cad-text);
+      cursor: pointer;
+    }
+
+    .cad-consent input[type="checkbox"] {
+      width: 19px;
+      height: 19px;
+      margin: 2px 0 0;
+      accent-color: var(--cad-cta);
+      flex-shrink: 0;
+    }
+
+    .cad-error {
+      background: #FEF3F2;
+      color: #B42318;
+      border-radius: 8px;
+      padding: 10px 12px;
+      font-size: 13.5px;
+      font-weight: 500;
+      margin: 0 0 13px;
+    }
+
+    .cad-confirm {
+      text-align: center;
+      padding: 8px 4px 4px;
+    }
+
+    .cad-confirm-icon {
+      width: 48px;
+      height: 48px;
+      margin: 0 auto 12px;
+      border-radius: 50%;
+      background: var(--cad-emerald-100);
+      color: var(--cad-emerald-700);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 22px;
+      font-weight: 800;
+    }
+
+    .cad-confirm h3 {
+      margin: 0 0 8px;
+      font-size: 18px;
+      font-weight: 800;
+      color: var(--cad-navy);
+    }
+
+    .cad-confirm p {
+      margin: 0 0 16px;
+      font-size: 14.5px;
+      color: var(--cad-muted);
+    }
+
+    .cad-footer {
+      padding-block: 18px 84px;
+      text-align: center;
+      font-size: 12.5px;
+      color: var(--cad-subtle);
+      border-top: 1px solid var(--cad-border);
+      background: #FFFFFF;
+    }
+
+    /* Bouton WhatsApp flottant (demandes urgentes / parents pressés) */
+    .cad-wa-float {
+      position: fixed;
+      right: 16px;
+      bottom: calc(16px + env(safe-area-inset-bottom, 0px));
+      z-index: 80;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 10px;
+      max-width: calc(100vw - 32px);
+    }
+
+    .cad-wa-popover {
+      width: 300px;
+      max-width: calc(100vw - 32px);
+      background: #FFFFFF;
+      border: 1px solid var(--cad-border);
+      border-top: 3px solid var(--cad-cta);
+      border-radius: 14px;
+      padding: 15px 16px;
+      box-shadow: 0 16px 38px rgba(15, 41, 66, 0.18);
+    }
+
+    .cad-wa-popover-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 6px;
+    }
+
+    .cad-wa-popover-title {
+      font-size: 14px;
+      font-weight: 800;
+      color: var(--cad-navy);
+    }
+
+    .cad-wa-popover-close {
+      width: 28px;
+      height: 28px;
+      border-radius: 7px;
+      border: 1px solid var(--cad-border);
+      background: #FFFFFF;
+      color: var(--cad-muted);
+      font-size: 17px;
+      line-height: 1;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+    }
+
+    .cad-wa-popover-text {
+      margin: 0 0 12px;
+      font-size: 13px;
+      color: var(--cad-muted);
+      line-height: 1.48;
+    }
+
+    .cad-wa-popover-text strong {
+      color: var(--cad-navy);
+    }
+
+    .cad-wa-link {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      width: 100%;
+      min-height: 44px;
+      padding: 10px 14px;
+      border-radius: 10px;
+      background: linear-gradient(180deg, var(--cad-cta) 0%, var(--cad-cta-dark) 100%);
+      color: #FFFFFF;
+      font-size: 14px;
+      font-weight: 700;
+      text-decoration: none;
+      box-shadow: 0 6px 16px -4px rgba(17, 98, 61, 0.42);
+    }
+
+    .cad-wa-link:hover {
+      background: linear-gradient(180deg, #136B42 0%, #0E5333 100%);
+    }
+
+    .cad-wa-alt {
+      display: block;
+      width: 100%;
+      margin-top: 8px;
+      padding: 6px 4px 2px;
+      border: none;
+      background: transparent;
+      color: var(--cad-navy);
+      font-size: 12.5px;
+      font-weight: 600;
+      text-align: center;
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      cursor: pointer;
+    }
+
+    .cad-wa-trigger {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      min-height: 46px;
+      padding: 10px 15px;
+      border-radius: 999px;
+      border: 1px solid var(--cad-cta-border);
+      background: linear-gradient(180deg, var(--cad-cta) 0%, var(--cad-cta-dark) 100%);
+      color: #FFFFFF;
+      font-size: 13.5px;
+      font-weight: 700;
+      box-shadow: 0 10px 26px -6px rgba(15, 41, 66, 0.34);
+      cursor: pointer;
+      transition: transform 0.14s ease, box-shadow 0.16s ease;
+    }
+
+    .cad-wa-trigger:hover {
+      transform: translateY(-1px);
+      box-shadow: 0 14px 30px -6px rgba(15, 41, 66, 0.4);
+    }
+
+    .cad-wa-trigger-sub {
+      font-size: 12px;
+      font-weight: 600;
+      opacity: 0.92;
+      padding-left: 6px;
+      border-left: 1px solid rgba(255, 255, 255, 0.32);
+    }
+
+    /* ======================================================================
+       BREAKPOINTS RESPONSIVES (Tablette & Ordinateur)
+       ====================================================================== */
+    @media (min-width: 480px) {
+      .cad-hero-actions {
+        grid-template-columns: 1fr 1fr;
+        max-width: 480px;
+      }
+
+      .cad-field-row {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+      }
+
+      .cad-days-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    @media (min-width: 768px) {
+      .cad-container {
+        padding-inline: 32px;
+      }
+
+      .cad-hero {
+        padding-block: 52px 48px;
+      }
+
+      .cad-hero h1 {
+        font-size: 38px;
+      }
+
+      .cad-hero-lead {
+        font-size: 16.5px;
+        margin-bottom: 24px;
+      }
+
+      .cad-hero-actions {
+        max-width: 500px;
+        gap: 14px;
+        margin-bottom: 32px;
+      }
+
+      .cad-trust-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+        padding-top: 24px;
+      }
+
+      .cad-main {
+        padding-block: 36px 56px;
+        gap: 32px;
+      }
+
+      .cad-section-title {
+        font-size: 22px;
+      }
+
+      .cad-steps-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 16px;
+      }
+
+      .cad-tutors-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+      }
+
+      .cad-card {
+        padding: 26px 28px;
+      }
+
+      .cad-days-grid {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+    }
+
+    @media (min-width: 980px) {
+      .cad-tutors-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="cad-page">
+    <!-- EN-TÊTE / HERO -->
+    <header class="cad-hero" id="haut">
+      <div class="cad-container">
+        <div class="cad-pill">
+          <span class="cad-dot" aria-hidden="true"></span>
+          <span>COURS À DOMICILE · Cotonou &amp; Abomey-Calavi</span>
+        </div>
+
+        <h1>Un répétiteur de maison sérieux et vérifié pour votre enfant.</h1>
+
+        <p class="cad-hero-lead">
+          Plateforme de mise en relation entre parents d'élèves et répétiteurs qualifiés sur tout Cotonou et tout Abomey-Calavi — un accompagnement sur mesure du CI au CM2, dans un cadre clair et rassurant.
+        </p>
+
+        <div class="cad-hero-actions">
+          <button type="button" class="cad-btn cad-btn-cta cad-btn-lg" data-open-form="demande-parent" data-focus-id="parentFullName">
+            <span>Trouver un répétiteur</span>
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="12" y1="5" x2="12" y2="19"/>
+              <polyline points="19 12 12 19 5 12"/>
+            </svg>
+          </button>
+          <button type="button" class="cad-btn cad-btn-navy cad-btn-lg" data-open-form="creer-profil" data-focus-id="fullName">
+            <span>Devenir répétiteur</span>
+          </button>
+        </div>
+
+        <ul class="cad-trust-grid" aria-label="Repères de confiance">
+          <li class="cad-trust-item">
+            <span class="cad-trust-icon" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                <polyline points="9 12 11 14 15 10"/>
+              </svg>
+            </span>
+            <div>
+              <strong>Répétiteurs vérifiés</strong>
+              <span>Chaque profil est contrôlé par notre équipe avant publication.</span>
+            </div>
+          </li>
+          <li class="cad-trust-item">
+            <span class="cad-trust-icon" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2" y="5" width="20" height="14" rx="2"/>
+                <line x1="2" y1="10" x2="22" y2="10"/>
+              </svg>
+            </span>
+            <div>
+              <strong>Avance puis solde en fin de mois</strong>
+              <span>Un cadre financier clair et un point avant de reconduire.</span>
+            </div>
+          </li>
+          <li class="cad-trust-item">
+            <span class="cad-trust-icon" aria-hidden="true">
+              <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
+                <circle cx="12" cy="10" r="3"/>
+              </svg>
+            </span>
+            <div>
+              <strong>Suivi personnalisé</strong>
+              <span>Intervention à domicile sur tout Cotonou et tout Calavi.</span>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </header>
+
+    <main class="cad-container cad-main">
+      <!-- FORMULAIRE PARENTS (OUVERT UNIQUEMENT AU CLIC) -->
+      <section class="cad-card cad-form-wrap" id="demande-parent" aria-labelledby="titre-demande-parent" hidden>
+        <div class="cad-head">
+          <div class="cad-head-left">
+            <span class="cad-badge">Parents</span>
+            <h2 id="titre-demande-parent">Demande pour un élève (Cotonou &amp; Calavi)</h2>
+          </div>
+          <button type="button" class="cad-close-btn" data-close-forms aria-label="Fermer le formulaire parent">
+            <span>Fermer</span>
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
+
+        <form id="parentForm" novalidate>
+          <div class="cad-selected-tutor" id="selectedTutorBanner" hidden>
+            <div>
+              <span>Répétiteur demandé</span>
+              <strong id="selectedTutorLabel"></strong>
+            </div>
+            <button type="button" class="cad-clear-tutor" id="clearSelectedTutor">Retirer</button>
+          </div>
+
+          <div class="cad-field">
+            <label for="parentFullName">Nom et prénom du parent</label>
+            <input type="text" id="parentFullName" placeholder="Ex. Mme Mireille Agossa" required>
+          </div>
+
+          <div class="cad-field">
+            <label for="parentPhone">Numéro WhatsApp / téléphone</label>
+            <input type="tel" id="parentPhone" placeholder="Ex. 01 97 00 00 00" required>
+          </div>
+
+          <div class="cad-field-row">
+            <div class="cad-field">
+              <label for="parentCity">Ville</label>
+              <select id="parentCity" required>
+                <option value="">Choisir</option>
+                <option value="Cotonou">Cotonou</option>
+                <option value="Calavi">Calavi (Abomey-Calavi)</option>
+              </select>
+            </div>
+            <div class="cad-field">
+              <label for="parentDistrict">Quartier exact</label>
+              <input type="text" id="parentDistrict" placeholder="Ex. Fidjrossè, Godomey..." required>
+            </div>
+          </div>
+
+          <div class="cad-field">
+            <label for="childClass">Classe de l'enfant</label>
+            <select id="childClass" required>
+              <option value="">Choisir la classe</option>
+              <option value="CI">CI</option>
+              <option value="CP">CP</option>
+              <option value="CE1">CE1</option>
+              <option value="CE2">CE2</option>
+              <option value="CM1">CM1</option>
+              <option value="CM2">CM2 (Préparation CEP)</option>
+            </select>
+            <span class="cad-hint">Primaire ouvert actuellement — d'autres niveaux (collège, lycée, université) ouvriront bientôt.</span>
+          </div>
+
+          <div class="cad-field">
+            <label for="parentBudget">Budget mensuel envisagé</label>
+            <select id="parentBudget" required>
+              <option value="">Choisir un budget</option>
+              <option value="15 000 FCFA / mois">15 000 FCFA / mois</option>
+              <option value="25 000 FCFA / mois">25 000 FCFA / mois</option>
+              <option value="À préciser">À préciser</option>
+            </select>
+          </div>
+
+          <div class="cad-field" id="customBudgetField" hidden>
+            <label for="customBudget">Précisez votre budget (facultatif)</label>
+            <input type="text" id="customBudget" inputmode="numeric" placeholder="Ex. 20 000 FCFA / mois">
+          </div>
+
+          <fieldset class="cad-fieldset">
+            <legend class="cad-legend">Créneaux souhaités</legend>
+
+            <div class="cad-schedule-block">
+              <span class="cad-sub-label">Jours souhaités</span>
+              <div class="cad-days-grid">
+                <label class="cad-slot-chip cad-slot-compact">
+                  <input type="checkbox" name="parentDays" value="Lundi">
+                  <span>Lundi</span>
+                </label>
+                <label class="cad-slot-chip cad-slot-compact">
+                  <input type="checkbox" name="parentDays" value="Mardi">
+                  <span>Mardi</span>
+                </label>
+                <label class="cad-slot-chip cad-slot-compact">
+                  <input type="checkbox" name="parentDays" value="Mercredi">
+                  <span>Mercredi</span>
+                </label>
+                <label class="cad-slot-chip cad-slot-compact">
+                  <input type="checkbox" name="parentDays" value="Jeudi">
+                  <span>Jeudi</span>
+                </label>
+                <label class="cad-slot-chip cad-slot-compact">
+                  <input type="checkbox" name="parentDays" value="Vendredi">
+                  <span>Vendredi</span>
+                </label>
+                <label class="cad-slot-chip cad-slot-compact">
+                  <input type="checkbox" name="parentDays" value="Samedi">
+                  <span>Samedi</span>
+                </label>
+                <label class="cad-slot-chip cad-slot-compact">
+                  <input type="checkbox" name="parentDays" value="Dimanche">
+                  <span>Dimanche</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="cad-schedule-block">
+              <span class="cad-sub-label">Moment de la journée</span>
+              <div class="cad-moment-grid">
+                <label class="cad-slot-chip">
+                  <input type="checkbox" id="momentMatin" name="parentMoments" value="Matin">
+                  <span>Matin</span>
+                </label>
+                <label class="cad-slot-chip">
+                  <input type="checkbox" id="momentSoir" name="parentMoments" value="Soir">
+                  <span>Soir</span>
+                </label>
+              </div>
+            </div>
+
+            <div class="cad-time-fields">
+              <div class="cad-field cad-time-field" id="morningTimeField" hidden>
+                <label for="morningTime">Tranche horaire envisagée (Matin)</label>
+                <select id="morningTime">
+                  <option value="">Choisir une tranche horaire</option>
+                  <option value="07h00 - 09h00">07h00 - 09h00</option>
+                  <option value="08h00 - 10h00">08h00 - 10h00</option>
+                  <option value="08h30 - 10h30">08h30 - 10h30</option>
+                  <option value="09h00 - 11h00">09h00 - 11h00</option>
+                  <option value="09h30 - 11h30">09h30 - 11h30</option>
+                  <option value="10h00 - 12h00">10h00 - 12h00</option>
+                  <option value="10h30 - 12h30">10h30 - 12h30</option>
+                  <option value="Autre">Autre horaire (préciser)</option>
+                </select>
+                <input type="text" id="morningCustomTime" placeholder="Précisez l'horaire du matin (ex. 09h15 - 10h45)" style="margin-top:2px;" hidden>
+              </div>
+
+              <div class="cad-field cad-time-field" id="eveningTimeField" hidden>
+                <label for="eveningTime">Tranche horaire envisagée (Soir)</label>
+                <select id="eveningTime">
+                  <option value="">Choisir une tranche horaire</option>
+                  <option value="15h00 - 17h00">15h00 - 17h00</option>
+                  <option value="16h00 - 18h00">16h00 - 18h00</option>
+                  <option value="16h30 - 18h30">16h30 - 18h30</option>
+                  <option value="17h00 - 19h00">17h00 - 19h00</option>
+                  <option value="17h30 - 19h30">17h30 - 19h30</option>
+                  <option value="18h00 - 20h00">18h00 - 20h00</option>
+                  <option value="18h30 - 20h30">18h30 - 20h30</option>
+                  <option value="Autre">Autre horaire (préciser)</option>
+                </select>
+                <input type="text" id="eveningCustomTime" placeholder="Précisez l'horaire du soir (ex. 17h15 - 18h45)" style="margin-top:2px;" hidden>
+              </div>
+            </div>
+          </fieldset>
+
+          <label class="cad-consent" for="parentConsent">
+            <input type="checkbox" id="parentConsent" required>
+            <span>J'accepte le fonctionnement : avance sur le 1er mois, solde en fin de mois et point ensemble avant de poursuivre le mois suivant.</span>
+          </label>
+
+          <p class="cad-error" id="parentFormError" role="alert" hidden></p>
+
+          <button type="submit" class="cad-btn cad-btn-cta cad-btn-full cad-btn-lg">
+            Envoyer ma demande
+          </button>
+        </form>
+
+        <div class="cad-confirm" id="parentConfirmationBox" role="status" aria-live="polite" hidden>
+          <div class="cad-confirm-icon" aria-hidden="true">✓</div>
+          <h3>Demande bien enregistrée</h3>
+          <p id="parentConfirmationText"></p>
+          <button type="button" class="cad-btn cad-btn-secondary cad-btn-full" id="newParentRequestBtn">
+            Faire une autre demande
+          </button>
+        </div>
+      </section>
+
+      <!-- FORMULAIRE RÉPÉTITEUR (OUVERT UNIQUEMENT AU CLIC) -->
+      <section class="cad-card cad-form-wrap" id="creer-profil" aria-labelledby="titre-formulaire" hidden>
+        <div class="cad-head">
+          <div class="cad-head-left">
+            <span class="cad-badge cad-badge-navy">Répétiteurs</span>
+            <h2 id="titre-formulaire">Créer mon profil</h2>
+          </div>
+          <button type="button" class="cad-close-btn" data-close-forms aria-label="Fermer le formulaire répétiteur">
+            <span>Fermer</span>
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
+
+        <form id="profileForm" novalidate>
+          <div class="cad-field">
+            <label for="fullName">Nom et prénom</label>
+            <input type="text" id="fullName" placeholder="Ex. Koffi Mensah" required>
+          </div>
+
+          <div class="cad-field">
+            <label for="whatsapp">Numéro WhatsApp</label>
+            <input type="tel" id="whatsapp" placeholder="Ex. 01 97 00 00 00" required>
+          </div>
+
+          <div class="cad-field">
+            <label for="city">Zone d'intervention (Ville)</label>
+            <select id="city" required>
+              <option value="">Choisir une zone</option>
+              <option value="Cotonou">Cotonou</option>
+              <option value="Calavi">Calavi (Abomey-Calavi)</option>
+              <option value="Les deux">Les deux (Cotonou et Calavi)</option>
+            </select>
+          </div>
+
+          <div class="cad-field">
+            <label for="level">Classe / niveau enseigné (Primaire)</label>
+            <select id="level" required>
+              <option value="">Choisir un niveau du primaire</option>
+              <option value="Primaire — CI au CP">Primaire — CI au CP</option>
+              <option value="Primaire — CE1 au CE2">Primaire — CE1 au CE2</option>
+              <option value="Primaire — CM1 au CM2 (CEP)">Primaire — CM1 au CM2 (CEP)</option>
+              <option value="Primaire — Tout le primaire (CI au CM2)">Primaire — Tout le primaire (CI au CM2)</option>
+            </select>
+            <span class="cad-hint">Inscriptions actuellement ouvertes pour le primaire (CI au CM2) — d'autres niveaux ouvriront bientôt.</span>
+          </div>
+
+          <div class="cad-field">
+            <label for="rate">Tarif mensuel indicatif (FCFA)</label>
+            <input type="text" id="rate" inputmode="numeric" placeholder="Ex. 25 000 FCFA" required>
+          </div>
+
+          <div class="cad-field">
+            <label for="presentation">Présentation</label>
+            <textarea
+              id="presentation"
+              rows="6"
+              placeholder="Présentez-vous en quelques phrases : votre parcours, votre expérience avec les élèves, votre méthode de travail et vos disponibilités..."
+              required
+            ></textarea>
+          </div>
+
+          <div class="cad-field">
+            <label for="tutorPhoto">Photo de profil (facultatif)</label>
+            <div class="cad-photo-upload">
+              <div class="cad-photo-preview" id="photoPreviewBox" aria-hidden="true">
+                <svg id="photoPlaceholderIcon" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                  <circle cx="12" cy="7" r="4"/>
+                </svg>
+                <img id="photoPreviewImg" src="" alt="Aperçu de votre photo" hidden>
+              </div>
+              <div class="cad-photo-controls">
+                <div class="cad-photo-actions">
+                  <label class="cad-file-label" for="tutorPhoto">
+                    <span>Choisir une photo</span>
+                  </label>
+                  <input type="file" id="tutorPhoto" class="cad-file-input" accept="image/*">
+                  <button type="button" class="cad-clear-tutor" id="removePhotoBtn" hidden>Retirer</button>
+                </div>
+                <span class="cad-hint" id="photoStatusHint">Format JPG ou PNG — redimensionnée automatiquement pour un affichage rapide.</span>
+              </div>
+            </div>
+          </div>
+
+          <p class="cad-error" id="formError" role="alert" hidden></p>
+
+          <button type="submit" class="cad-btn cad-btn-navy cad-btn-full cad-btn-lg">
+            Valider mon profil
+          </button>
+        </form>
+
+        <div class="cad-confirm" id="confirmationBox" role="status" aria-live="polite" hidden>
+          <div class="cad-confirm-icon" aria-hidden="true">✓</div>
+          <h3>Profil bien envoyé</h3>
+          <p id="confirmationText"></p>
+          <button type="button" class="cad-btn cad-btn-secondary cad-btn-full" id="newProfileBtn">
+            Enregistrer un autre profil
+          </button>
+        </div>
+      </section>
+
+      <!-- SECTION COMMENT ÇA MARCHE (3 ÉTAPES) -->
+      <section aria-labelledby="titre-etapes">
+        <h2 class="cad-section-title" id="titre-etapes">Comment ça marche</h2>
+        <p class="cad-section-sub">Un parcours simple et encadré en 3 étapes pour les familles de Cotonou et d'Abomey-Calavi.</p>
+
+        <ol class="cad-steps-grid">
+          <li class="cad-step-card">
+            <span class="cad-step-num" aria-hidden="true">1</span>
+            <h3>Décrivez votre besoin</h3>
+            <p>Indiquez la classe de votre enfant (CI au CM2), votre quartier exact, votre budget mensuel et vos créneaux préférés.</p>
+          </li>
+          <li class="cad-step-card">
+            <span class="cad-step-num" aria-hidden="true">2</span>
+            <h3>Sélection d'un répétiteur vérifié</h3>
+            <p>Notre équipe effectue un suivi préalable, vous propose un profil contrôlé et valide le cadre (avance sur le 1er mois, solde en fin de mois).</p>
+          </li>
+          <li class="cad-step-card">
+            <span class="cad-step-num" aria-hidden="true">3</span>
+            <h3>Démarrage à domicile avec point mensuel</h3>
+            <p>Les cours commencent chez vous aux horaires convenus, avec un point d'étape ensemble avant de poursuivre le mois suivant.</p>
+          </li>
+        </ol>
+      </section>
+
+      <!-- SECTION RÉPÉTITEURS VÉRIFIÉS (ALIMENTÉE EN GET PAR GOOGLE SHEETS) -->
+      <section class="cad-card" id="repetiteurs" aria-labelledby="titre-repetiteurs">
+        <div class="cad-head">
+          <h2 id="titre-repetiteurs">Répétiteurs vérifiés</h2>
+          <span class="cad-badge" id="tutorsStatusBadge">Inscriptions en cours</span>
+        </div>
+
+        <!-- Liste dynamique des profils validés (affichée uniquement si Google Sheets retourne des profils) -->
+        <div class="cad-tutors-grid" id="tutorsList" hidden></div>
+
+        <!-- Encart sobre par défaut tant qu'aucun profil n'est encore validé -->
+        <div class="cad-empty" id="tutorsEmpty">
+          <div class="cad-empty-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+              <circle cx="9" cy="7" r="4"/>
+              <line x1="19" y1="8" x2="19" y2="14"/>
+              <line x1="22" y1="11" x2="16" y2="11"/>
+            </svg>
+          </div>
+          <p class="cad-empty-title">Aucun profil vérifié n'est encore publié — les inscriptions sont ouvertes.</p>
+          <p class="cad-empty-text">
+            Vous enseignez à Cotonou ou à Abomey-Calavi ? Soumettez votre profil dès maintenant pour rejoindre les premiers répétiteurs vérifiés.
+          </p>
+          <div class="cad-empty-actions">
+            <button type="button" class="cad-btn cad-btn-navy cad-btn-full" data-open-form="creer-profil" data-focus-id="fullName">
+              Créer mon profil
+            </button>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="cad-footer">
+      <div class="cad-container">COURS À DOMICILE · Cotonou &amp; Abomey-Calavi, Bénin</div>
+    </footer>
+
+    <!-- Fenêtre modale de lecture complète de la présentation -->
+    <div class="cad-modal-backdrop" id="tutorDetailModal" role="dialog" aria-modal="true" aria-labelledby="modalTutorName" hidden>
+      <div class="cad-modal-card">
+        <div class="cad-head" style="margin-bottom:0;">
+          <div class="cad-tutor-top" style="min-width:0; flex:1;">
+            <div class="cad-avatar" id="modalTutorAvatar" aria-hidden="true"></div>
+            <div class="cad-head-left">
+              <span class="cad-badge">✓ Profil vérifié</span>
+              <h2 id="modalTutorName"></h2>
+            </div>
+          </div>
+          <button type="button" class="cad-close-btn" id="closeTutorModal" aria-label="Fermer la présentation">
+            <span>Fermer</span>
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
+        <div class="cad-tutor-meta" id="modalTutorMeta"></div>
+        <p class="cad-modal-bio" id="modalTutorBio"></p>
+        <button type="button" class="cad-btn cad-btn-cta cad-btn-full" id="modalRequestTutorBtn">
+          Demander ce répétiteur
+        </button>
+      </div>
+    </div>
+
+    <!-- Bouton WhatsApp flottant (demandes urgentes / parents pressés uniquement) -->
+    <div class="cad-wa-float" id="waFloatWidget">
+      <div class="cad-wa-popover" id="waPopover" role="region" aria-label="Contact WhatsApp urgent" hidden>
+        <div class="cad-wa-popover-head">
+          <span class="cad-wa-popover-title">WhatsApp · Demandes urgentes</span>
+          <button type="button" class="cad-wa-popover-close" id="waCloseBtn" aria-label="Fermer l'encart WhatsApp">&times;</button>
+        </div>
+        <p class="cad-wa-popover-text">
+          Canal réservé <strong>exclusivement aux demandes urgentes</strong> ou aux parents pressés qui n'ont pas le temps de remplir le formulaire.
+        </p>
+        <a
+          class="cad-wa-link"
+          href="https://wa.me/22990467227?text=Bonjour%2C%20j%27ai%20une%20demande%20urgente%20de%20r%C3%A9p%C3%A9titeur%20%C3%A0%20domicile%20(Cotonou%20%2F%20Calavi)."
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M20.52 3.48A11.82 11.82 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.6 5.95L0 24l6.33-1.66a11.84 11.84 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42zM12.07 21.8h-.01a9.86 9.86 0 0 1-5.03-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.84 9.84 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.82 9.82 0 0 1 2.9 7c0 5.46-4.44 9.89-9.89 9.89zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/>
+          </svg>
+          <span>Écrire sur WhatsApp</span>
+        </a>
+        <button type="button" class="cad-wa-alt" id="waOpenFormBtn">
+          Ou remplir le formulaire rapide
+        </button>
+      </div>
+
+      <button
+        type="button"
+        class="cad-wa-trigger"
+        id="waTriggerBtn"
+        aria-expanded="false"
+        aria-controls="waPopover"
+        aria-label="WhatsApp — réservé aux demandes urgentes"
+      >
+        <svg width="19" height="19" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M20.52 3.48A11.82 11.82 0 0 0 12.06 0C5.5 0 .16 5.34.16 11.9c0 2.1.55 4.14 1.6 5.95L0 24l6.33-1.66a11.84 11.84 0 0 0 5.73 1.46h.01c6.56 0 11.9-5.34 11.9-11.9 0-3.18-1.24-6.17-3.45-8.42zM12.07 21.8h-.01a9.86 9.86 0 0 1-5.03-1.38l-.36-.21-3.76.99 1-3.66-.24-.38a9.84 9.84 0 0 1-1.51-5.26c0-5.45 4.44-9.89 9.9-9.89 2.64 0 5.13 1.03 7 2.9a9.82 9.82 0 0 1 2.9 7c0 5.46-4.44 9.89-9.89 9.89zm5.42-7.4c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.02-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.22 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.08 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35z"/>
+        </svg>
+        <span>WhatsApp</span>
+        <span class="cad-wa-trigger-sub">Urgent</span>
+      </button>
+    </div>
+  </div>
+
+  <script>
+    (() => {
+      const WEBHOOK_URL =
+        'https://script.google.com/macros/s/AKfycbyQFfwooZZIuxD_Dy7xu0qmDVMjxIoUWk7ntpD_O9PRAGcRZ-RVV9UR-St5XSkhP1_3/exec';
+
+      const parentSection = document.getElementById('demande-parent');
+      const profileSection = document.getElementById('creer-profil');
+      const tutorsList = document.getElementById('tutorsList');
+      const tutorsEmpty = document.getElementById('tutorsEmpty');
+      const tutorsStatusBadge = document.getElementById('tutorsStatusBadge');
+
+      const parentForm = document.getElementById('parentForm');
+      const selectedTutorBanner = document.getElementById('selectedTutorBanner');
+      const selectedTutorLabel = document.getElementById('selectedTutorLabel');
+      const clearSelectedTutorBtn = document.getElementById('clearSelectedTutor');
+      const parentFormError = document.getElementById('parentFormError');
+      const parentConfirmationBox = document.getElementById('parentConfirmationBox');
+      const parentConfirmationText = document.getElementById('parentConfirmationText');
+      const newParentRequestBtn = document.getElementById('newParentRequestBtn');
+      const parentCitySelect = document.getElementById('parentCity');
+      const parentBudget = document.getElementById('parentBudget');
+      const customBudgetField = document.getElementById('customBudgetField');
+      const customBudget = document.getElementById('customBudget');
+      const momentMatin = document.getElementById('momentMatin');
+      const momentSoir = document.getElementById('momentSoir');
+      const morningTimeField = document.getElementById('morningTimeField');
+      const eveningTimeField = document.getElementById('eveningTimeField');
+      const morningTimeInput = document.getElementById('morningTime');
+      const eveningTimeInput = document.getElementById('eveningTime');
+      const morningCustomTime = document.getElementById('morningCustomTime');
+      const eveningCustomTime = document.getElementById('eveningCustomTime');
+
+      const profileForm = document.getElementById('profileForm');
+      const formError = document.getElementById('formError');
+      const confirmationBox = document.getElementById('confirmationBox');
+      const confirmationText = document.getElementById('confirmationText');
+      const newProfileBtn = document.getElementById('newProfileBtn');
+
+      let loadedTutors = [];
+      let selectedTutor = null;
+
+      function setSelectedTutor(tutor) {
+        selectedTutor = tutor || null;
+        if (selectedTutor && selectedTutorBanner && selectedTutorLabel) {
+          const shortName = formatDisplayName(selectedTutor.fullName || selectedTutor.name || '');
+          const levelPart = selectedTutor.level ? ` · ${selectedTutor.level}` : '';
+          selectedTutorLabel.textContent = `${shortName}${levelPart}`;
+          selectedTutorBanner.hidden = false;
+        } else if (selectedTutorBanner) {
+          selectedTutorBanner.hidden = true;
+          if (selectedTutorLabel) selectedTutorLabel.textContent = '';
+        }
+      }
+
+      if (clearSelectedTutorBtn) {
+        clearSelectedTutorBtn.addEventListener('click', () => setSelectedTutor(null));
+      }
+
+      function showParentForm() {
+        parentConfirmationBox.hidden = true;
+        parentForm.hidden = false;
+        parentFormError.hidden = true;
+      }
+
+      function showTutorForm() {
+        confirmationBox.hidden = true;
+        profileForm.hidden = false;
+        formError.hidden = true;
+      }
+
+      function openFormSection(targetId, focusId, tutorObj) {
+        if (targetId === 'demande-parent') {
+          parentSection.hidden = false;
+          profileSection.hidden = true;
+          showParentForm();
+          setSelectedTutor(tutorObj || null);
+
+          if (parentCitySelect) {
+            const rawCity = tutorObj && tutorObj.city ? String(tutorObj.city).toLowerCase() : '';
+            const hasCotonou = rawCity.includes('cotonou');
+            const hasCalavi = rawCity.includes('calavi');
+            const isBoth = rawCity.includes('deux') || (hasCotonou && hasCalavi);
+
+            if (isBoth || !rawCity) {
+              if (tutorObj) parentCitySelect.value = '';
+            } else if (hasCalavi) {
+              parentCitySelect.value = 'Calavi';
+            } else if (hasCotonou) {
+              parentCitySelect.value = 'Cotonou';
+            }
+          }
+        } else if (targetId === 'creer-profil') {
+          parentSection.hidden = true;
+          profileSection.hidden = false;
+          showTutorForm();
+        }
+
+        const el = document.getElementById(targetId);
+        if (el) {
+          el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+          el.classList.add('is-highlighted');
+          setTimeout(() => el.classList.remove('is-highlighted'), 1200);
+        }
+        if (focusId) {
+          const inp = document.getElementById(focusId);
+          if (inp) setTimeout(() => inp.focus({ preventScroll: true }), 350);
+        }
+      }
+
+      function closeAllForms() {
+        parentSection.hidden = true;
+        profileSection.hidden = true;
+        const hero = document.getElementById('haut');
+        if (hero) hero.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+
+      document.querySelectorAll('[data-open-form]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          openFormSection(
+            btn.getAttribute('data-open-form'),
+            btn.getAttribute('data-focus-id')
+          );
+        });
+      });
+
+      document.querySelectorAll('[data-close-forms]').forEach(btn => {
+        btn.addEventListener('click', closeAllForms);
+      });
+
+      function escapeHtml(text) {
+        const div = document.createElement('div');
+        div.textContent = text == null ? '' : String(text);
+        return div.innerHTML;
+      }
+
+      function formatDisplayName(fullName) {
+        const parts = String(fullName || '').trim().split(/\s+/).filter(Boolean);
+        if (parts.length === 0) return 'Répétiteur';
+        if (parts.length === 1) return parts[0];
+        return `${parts[0]} ${parts[parts.length - 1].charAt(0).toUpperCase()}.`;
+      }
+
+      function getInitials(fullName) {
+        const parts = String(fullName || '').trim().split(/\s+/).filter(Boolean);
+        if (parts.length === 0) return 'R';
+        if (parts.length === 1) return parts[0].slice(0, 2).toUpperCase();
+        return (parts[0].charAt(0) + parts[parts.length - 1].charAt(0)).toUpperCase();
+      }
+
+      function isSafePhotoUrl(url) {
+        const val = String(url || '').trim();
+        return val.startsWith('data:image/') || val.startsWith('https://');
+      }
+
+      function renderAvatarHtml(photo, initials, shortName) {
+        if (isSafePhotoUrl(photo)) {
+          return `<img src="${escapeHtml(photo)}" alt="Photo de ${escapeHtml(shortName)}" loading="lazy" referrerpolicy="no-referrer">`;
+        }
+        return escapeHtml(initials);
+      }
+
+      function renderVerifiedTutors(list) {
+        loadedTutors = Array.isArray(list) ? list : [];
+
+        if (loadedTutors.length === 0) {
+          tutorsList.hidden = true;
+          tutorsList.innerHTML = '';
+          tutorsEmpty.hidden = false;
+          tutorsStatusBadge.textContent = 'Inscriptions en cours';
+          return;
+        }
+
+        tutorsStatusBadge.textContent =
+          loadedTutors.length === 1 ? '1 profil vérifié' : `${loadedTutors.length} profils vérifiés`;
+
+        tutorsList.innerHTML = loadedTutors.map((tutor, index) => {
+          const rawName = tutor.fullName || tutor.name || '';
+          const initials = getInitials(rawName);
+          const shortName = formatDisplayName(rawName);
+          const city = tutor.city || 'Cotonou / Calavi';
+          const level = tutor.level || 'Primaire';
+          const rate = tutor.rate ? `${tutor.rate}` : 'À convenir';
+          const presentation = tutor.presentation || '';
+          const photo = tutor.photo || '';
+
+          const isLongBio = presentation.length > 105;
+
+          return `
+            <article class="cad-tutor-card">
+              <div class="cad-tutor-top">
+                <div class="cad-avatar" aria-hidden="true">${renderAvatarHtml(photo, initials, shortName)}</div>
+                <div class="cad-tutor-id">
+                  <div class="cad-tutor-name-row">
+                    <h3 class="cad-tutor-name">${escapeHtml(shortName)}</h3>
+                    <span class="cad-badge">✓ Profil vérifié</span>
+                  </div>
+                </div>
+              </div>
+              <div class="cad-tutor-meta">
+                <div><strong>Zone :</strong> ${escapeHtml(city)}</div>
+                <div><strong>Niveau :</strong> ${escapeHtml(level)}</div>
+                <div><strong>Tarif indicatif :</strong> ${escapeHtml(rate)}</div>
+              </div>
+              <div class="cad-tutor-bio-wrap">
+                <p class="cad-tutor-bio">${escapeHtml(presentation)}</p>
+                ${isLongBio ? `<button type="button" class="cad-read-more" data-bio-index="${index}">Lire la suite</button>` : ''}
+              </div>
+              <button
+                type="button"
+                class="cad-btn cad-btn-cta cad-btn-sm cad-btn-full"
+                data-tutor-index="${index}"
+              >
+                Demander ce répétiteur
+              </button>
+            </article>
+          `;
+        }).join('');
+
+        tutorsEmpty.hidden = true;
+        tutorsList.hidden = false;
+      }
+
+      const tutorDetailModal = document.getElementById('tutorDetailModal');
+      const modalTutorAvatar = document.getElementById('modalTutorAvatar');
+      const modalTutorName = document.getElementById('modalTutorName');
+      const modalTutorMeta = document.getElementById('modalTutorMeta');
+      const modalTutorBio = document.getElementById('modalTutorBio');
+      const closeTutorModalBtn = document.getElementById('closeTutorModal');
+      const modalRequestTutorBtn = document.getElementById('modalRequestTutorBtn');
+      let modalTutorObj = null;
+
+      function openTutorModal(tutor) {
+        if (!tutor || !tutorDetailModal) return;
+        modalTutorObj = tutor;
+        const rawName = tutor.fullName || tutor.name || '';
+        const shortName = formatDisplayName(rawName);
+        const initials = getInitials(rawName);
+        if (modalTutorAvatar) {
+          modalTutorAvatar.innerHTML = renderAvatarHtml(tutor.photo || '', initials, shortName);
+        }
+        modalTutorName.textContent = shortName;
+        modalTutorMeta.innerHTML = `
+          <div><strong>Zone :</strong> ${escapeHtml(tutor.city || 'Cotonou / Calavi')}</div>
+          <div><strong>Niveau :</strong> ${escapeHtml(tutor.level || 'Primaire')}</div>
+          <div><strong>Tarif indicatif :</strong> ${escapeHtml(tutor.rate || 'À convenir')}</div>
+        `;
+        modalTutorBio.textContent = tutor.presentation || '';
+        tutorDetailModal.hidden = false;
+      }
+
+      function closeTutorModal() {
+        if (tutorDetailModal) tutorDetailModal.hidden = true;
+        modalTutorObj = null;
+      }
+
+      if (closeTutorModalBtn) closeTutorModalBtn.addEventListener('click', closeTutorModal);
+      if (tutorDetailModal) {
+        tutorDetailModal.addEventListener('click', e => {
+          if (e.target === tutorDetailModal) closeTutorModal();
+        });
+      }
+      if (modalRequestTutorBtn) {
+        modalRequestTutorBtn.addEventListener('click', () => {
+          const picked = modalTutorObj;
+          closeTutorModal();
+          openFormSection('demande-parent', 'parentFullName', picked);
+        });
+      }
+      document.addEventListener('keydown', e => {
+        if (e.key === 'Escape' && tutorDetailModal && !tutorDetailModal.hidden) {
+          closeTutorModal();
+        }
+      });
+
+      tutorsList.addEventListener('click', e => {
+        const readBtn = e.target.closest('[data-bio-index]');
+        if (readBtn) {
+          const idx = Number(readBtn.getAttribute('data-bio-index'));
+          openTutorModal(loadedTutors[idx] || null);
+          return;
+        }
+        const btn = e.target.closest('[data-tutor-index]');
+        if (!btn) return;
+        const idx = Number(btn.getAttribute('data-tutor-index'));
+        const tutor = loadedTutors[idx] || null;
+        openFormSection('demande-parent', 'parentFullName', tutor);
+      });
+
+      async function loadVerifiedTutors() {
+        try {
+          const response = await fetch(WEBHOOK_URL, { method: 'GET' });
+          if (!response.ok) return;
+          const data = await response.json();
+          if (data && Array.isArray(data.repetiteurs) && data.repetiteurs.length > 0) {
+            renderVerifiedTutors(data.repetiteurs);
+          }
+        } catch (_err) {
+          // Garde l'encart sobre par défaut si aucun profil n'est encore accessible
+        }
+      }
+
+      function formatRate(raw) {
+        const cleaned = raw.trim();
+        if (!cleaned) return '';
+        if (/fcfa/i.test(cleaned)) return cleaned;
+        const digits = cleaned.replace(/\s+/g, '');
+        if (/^\d+$/.test(digits)) return `${Number(digits).toLocaleString('fr-FR')} FCFA`;
+        return `${cleaned} FCFA`;
+      }
+
+      parentBudget.addEventListener('change', () => {
+        const isCustom = parentBudget.value === 'À préciser';
+        customBudgetField.hidden = !isCustom;
+        if (!isCustom) customBudget.value = '';
+      });
+
+      momentMatin.addEventListener('change', () => {
+        morningTimeField.hidden = !momentMatin.checked;
+        if (!momentMatin.checked) {
+          morningTimeInput.value = '';
+          morningCustomTime.value = '';
+          morningCustomTime.hidden = true;
+        }
+      });
+
+      momentSoir.addEventListener('change', () => {
+        eveningTimeField.hidden = !momentSoir.checked;
+        if (!momentSoir.checked) {
+          eveningTimeInput.value = '';
+          eveningCustomTime.value = '';
+          eveningCustomTime.hidden = true;
+        }
+      });
+
+      morningTimeInput.addEventListener('change', () => {
+        const isOther = morningTimeInput.value === 'Autre';
+        morningCustomTime.hidden = !isOther;
+        if (isOther) morningCustomTime.focus();
+        else morningCustomTime.value = '';
+      });
+
+      eveningTimeInput.addEventListener('change', () => {
+        const isOther = eveningTimeInput.value === 'Autre';
+        eveningCustomTime.hidden = !isOther;
+        if (isOther) eveningCustomTime.focus();
+        else eveningCustomTime.value = '';
+      });
+
+      async function sendToWebhook(payload) {
+        await fetch(WEBHOOK_URL, {
+          method: 'POST',
+          mode: 'no-cors',
+          headers: {
+            'Content-Type': 'text/plain;charset=utf-8',
+          },
+          body: JSON.stringify(payload),
+        });
+      }
+
+      parentForm.addEventListener('submit', async e => {
+        e.preventDefault();
+        const submitBtn = parentForm.querySelector('button[type="submit"]');
+        if (submitBtn && submitBtn.disabled) return;
+
+        const name = document.getElementById('parentFullName').value.trim();
+        const phone = document.getElementById('parentPhone').value.trim();
+        const city = document.getElementById('parentCity').value;
+        const dist = document.getElementById('parentDistrict').value.trim();
+        const cls = document.getElementById('childClass').value;
+        const budgetChoice = parentBudget.value;
+        const customVal = customBudget.value.trim();
+        const days = Array.from(parentForm.querySelectorAll('input[name="parentDays"]:checked')).map(i => i.value);
+        const isMatin = momentMatin.checked;
+        const isSoir = momentSoir.checked;
+        const morningSel = morningTimeInput.value;
+        const eveningSel = eveningTimeInput.value;
+        const morningVal = morningSel === 'Autre' ? morningCustomTime.value.trim() : morningSel;
+        const eveningVal = eveningSel === 'Autre' ? eveningCustomTime.value.trim() : eveningSel;
+        const consent = document.getElementById('parentConsent').checked;
+
+        if (!name || !phone || !city || !dist || !cls || !budgetChoice) {
+          parentFormError.textContent = 'Merci de renseigner votre nom, téléphone, ville, quartier exact, classe de l’enfant et budget.';
+          parentFormError.hidden = false;
+          return;
+        }
+        if (days.length === 0) {
+          parentFormError.textContent = 'Merci de sélectionner au moins un jour souhaité.';
+          parentFormError.hidden = false;
+          return;
+        }
+        if (!isMatin && !isSoir) {
+          parentFormError.textContent = 'Merci de choisir au moins un moment de la journée (Matin ou Soir).';
+          parentFormError.hidden = false;
+          return;
+        }
+        if (isMatin && !morningVal) {
+          parentFormError.textContent = 'Merci de choisir ou préciser la tranche horaire souhaitée pour le matin.';
+          parentFormError.hidden = false;
+          (morningSel === 'Autre' ? morningCustomTime : morningTimeInput).focus();
+          return;
+        }
+        if (isSoir && !eveningVal) {
+          parentFormError.textContent = 'Merci de choisir ou préciser la tranche horaire souhaitée pour le soir.';
+          parentFormError.hidden = false;
+          (eveningSel === 'Autre' ? eveningCustomTime : eveningTimeInput).focus();
+          return;
+        }
+        if (!consent) {
+          parentFormError.textContent = 'Merci de cocher la case d’acceptation du fonctionnement avant de valider votre demande.';
+          parentFormError.hidden = false;
+          return;
+        }
+
+        parentFormError.hidden = true;
+        const cityLabel = city === 'Calavi' ? 'Calavi (Abomey-Calavi)' : city;
+        const budgetLabel = budgetChoice === 'À préciser' && customVal ? `${formatRate(customVal)} / mois` : budgetChoice;
+        const scheduleParts = [];
+        if (isMatin) scheduleParts.push(`Matin (${morningVal})`);
+        if (isSoir) scheduleParts.push(`Soir (${eveningVal})`);
+
+        const originalBtnText = submitBtn ? submitBtn.textContent : '';
+        if (submitBtn) {
+          submitBtn.disabled = true;
+          submitBtn.textContent = 'Envoi en cours...';
+        }
+
+        const requestedTutorName = selectedTutor
+          ? (selectedTutor.fullName || selectedTutor.name || '').trim()
+          : '';
+        const requestedTutorShort = requestedTutorName
+          ? formatDisplayName(requestedTutorName)
+          : '';
+
+        try {
+          await sendToWebhook({
+            type: 'parent',
+            name,
+            phone,
+            city: cityLabel,
+            district: dist,
+            childClass: cls,
+            budget: budgetLabel,
+            days: days.join(', '),
+            schedule: scheduleParts.join(' et '),
+            consent: true,
+            requestedTutor: requestedTutorName || 'Demande générale',
+          });
+
+          const tutorNote = requestedTutorShort
+            ? ` (répétiteur souhaité : ${requestedTutorShort})`
+            : '';
+
+          parentConfirmationText.textContent =
+            `Merci ${name}. Votre demande pour un élève en ${cls}${tutorNote} (${dist}, ${cityLabel} · Jours : ${days.join(', ')} · Horaires : ${scheduleParts.join(' et ')} · budget : ${budgetLabel}) a bien été transmise. Un suivi est effectué par notre équipe au ${phone} avant toute mise en relation.`;
+          parentForm.hidden = true;
+          parentConfirmationBox.hidden = false;
+        } catch (_err) {
+          parentFormError.textContent = 'Échec de l’envoi : vérifiez votre connexion internet et réessayez.';
+          parentFormError.hidden = false;
+        } finally {
+          if (submitBtn) {
+            submitBtn.disabled = false;
+            submitBtn.textContent = originalBtnText;
+          }
+        }
+      });
+
+      newParentRequestBtn.addEventListener('click', () => {
+        parentForm.reset();
+        setSelectedTutor(null);
+        customBudgetField.hidden = true;
+        morningTimeField.hidden = true;
+        eveningTimeField.hidden = true;
+        morningCustomTime.hidden = true;
+        eveningCustomTime.hidden = true;
+        showParentForm();
+        document.getElementById('parentFullName').focus();
+      });
+
+      const tutorPhotoInput = document.getElementById('tutorPhoto');
+      const photoPreviewImg = document.getElementById('photoPreviewImg');
+      const photoPlaceholderIcon = document.getElementById('photoPlaceholderIcon');
+      const removePhotoBtn = document.getElementById('removePhotoBtn');
+      const photoStatusHint = document.getElementById('photoStatusHint');
+      let uploadedPhotoDataUrl = '';
+
+      function clearUploadedPhoto() {
+        uploadedPhotoDataUrl = '';
+        if (tutorPhotoInput) tutorPhotoInput.value = '';
+        if (photoPreviewImg) {
+          photoPreviewImg.src = '';
+          photoPreviewImg.hidden = true;
+        }
+        if (photoPlaceholderIcon) photoPlaceholderIcon.hidden = false;
+        if (removePhotoBtn) removePhotoBtn.hidden = true;
+        if (photoStatusHint) {
+          photoStatusHint.textContent = 'Format JPG ou PNG — redimensionnée automatiquement pour un affichage rapide.';
+        }
+      }
+
+      function compressPhotoToDataUrl(file) {
+        return new Promise((resolve, reject) => {
+          const reader = new FileReader();
+          reader.onerror = () => reject(new Error('Lecture impossible'));
+          reader.onload = () => {
+            const img = new Image();
+            img.onerror = () => reject(new Error('Image invalide'));
+            img.onload = () => {
+              const side = Math.min(img.width, img.height);
+              const sx = (img.width - side) / 2;
+              const sy = (img.height - side) / 2;
+
+              const renderAt = (size, quality) => {
+                const canvas = document.createElement('canvas');
+                canvas.width = size;
+                canvas.height = size;
+                const ctx = canvas.getContext('2d');
+                ctx.fillStyle = '#FFFFFF';
+                ctx.fillRect(0, 0, size, size);
+                ctx.drawImage(img, sx, sy, side, side, 0, 0, size, size);
+                return canvas.toDataURL('image/jpeg', quality);
+              };
+
+              let dataUrl = renderAt(180, 0.72);
+              if (dataUrl.length > 35000) dataUrl = renderAt(150, 0.62);
+              if (dataUrl.length > 42000) dataUrl = renderAt(120, 0.55);
+              resolve(dataUrl);
+            };
+            img.src = reader.result;
+          };
+          reader.readAsDataURL(file);
+        });
+      }
+
+      if (tutorPhotoInput) {
+        tutorPhotoInput.addEventListener('change', async () => {
+          const file = tutorPhotoInput.files && tutorPhotoInput.files[0];
+          if (!file) return;
+          if (!file.type || !file.type.startsWith('image/')) {
+            if (photoStatusHint) photoStatusHint.textContent = 'Merci de sélectionner une image (JPG ou PNG).';
+            tutorPhotoInput.value = '';
+            return;
+          }
+          if (photoStatusHint) photoStatusHint.textContent = 'Préparation de la photo...';
+          try {
+            const dataUrl = await compressPhotoToDataUrl(file);
+            uploadedPhotoDataUrl = dataUrl;
+            if (photoPreviewImg) {
+              photoPreviewImg.src = dataUrl;
+              photoPreviewImg.hidden = false;
+            }
+            if (photoPlaceholderIcon) photoPlaceholderIcon.hidden = true;
+            if (removePhotoBtn) removePhotoBtn.hidden = false;
+            if (photoStatusHint) photoStatusHint.textContent = 'Photo prête à être enregistrée avec votre profil.';
+          } catch (_err) {
+            clearUploadedPhoto();
+            if (photoStatusHint) photoStatusHint.textContent = 'Impossible de lire cette image. Essayez un autre fichier JPG/PNG.';
+          }
+        });
+      }
+
+      if (removePhotoBtn) {
+        removePhotoBtn.addEventListener('click', clearUploadedPhoto);
+      }
+
+      profileForm.addEventListener('submit', async e => {
+        e.preventDefault();
+        const submitBtn = profileForm.querySelector('button[type="submit"]');
+        if (submitBtn && submitBtn.disabled) return;
+
+        const fullName = document.getElementById('fullName').value.trim();
+        const whatsapp = document.getElementById('whatsapp').value.trim();
+        const city = document.getElementById('city').value;
+        const level = document.getElementById('level').value;
+        const rate = document.getElementById('rate').value.trim();
+        const presentation = document.getElementById('presentation').value.trim();
+
+        if (!fullName || !whatsapp || !city || !level || !rate || !presentation) {
+          formError.textContent = 'Merci de remplir tous les champs, y compris votre présentation.';
+          formError.hidden = false;
+          return;
+        }
+
+        formError.hidden = true;
+        const cityLabel =
+          city === 'Les deux'
+            ? 'Cotonou et Calavi'
+            : city === 'Calavi'
+            ? 'Calavi (Abomey-Calavi)'
+            : city;
+
+        const originalBtnText = submitBtn ? submitBtn.textContent : '';
+        if (submitBtn) {
+          submitBtn.disabled = true;
+          submitBtn.textContent = 'Envoi en cours...';
+        }
+
+        try {
+          await sendToWebhook({
+            type: 'repetiteur',
+            fullName,
+            whatsapp,
+            city: cityLabel,
+            level,
+            rate: formatRate(rate),
+            presentation,
+            photo: uploadedPhotoDataUrl,
+          });
+
+          confirmationText.textContent =
+            `Merci ${fullName}. Votre profil a bien été transmis et apparaîtra sur la page dès sa validation par notre équipe.`;
+          profileForm.hidden = true;
+          confirmationBox.hidden = false;
+        } catch (_err) {
+          formError.textContent = 'Échec de l’envoi : vérifiez votre connexion internet et réessayez.';
+          formError.hidden = false;
+        } finally {
+          if (submitBtn) {
+            submitBtn.disabled = false;
+            submitBtn.textContent = originalBtnText;
+          }
+        }
+      });
+
+      newProfileBtn.addEventListener('click', () => {
+        profileForm.reset();
+        clearUploadedPhoto();
+        showTutorForm();
+        document.getElementById('fullName').focus();
+      });
+
+      // Bouton WhatsApp flottant (demandes urgentes / parents pressés)
+      const waFloatWidget = document.getElementById('waFloatWidget');
+      const waTriggerBtn = document.getElementById('waTriggerBtn');
+      const waPopover = document.getElementById('waPopover');
+      const waCloseBtn = document.getElementById('waCloseBtn');
+      const waOpenFormBtn = document.getElementById('waOpenFormBtn');
+
+      function setWaPopover(open) {
+        if (!waPopover || !waTriggerBtn) return;
+        waPopover.hidden = !open;
+        waTriggerBtn.setAttribute('aria-expanded', String(open));
+      }
+
+      if (waTriggerBtn && waPopover) {
+        waTriggerBtn.addEventListener('click', () => {
+          setWaPopover(waPopover.hidden);
+        });
+      }
+      if (waCloseBtn) {
+        waCloseBtn.addEventListener('click', () => setWaPopover(false));
+      }
+      if (waOpenFormBtn) {
+        waOpenFormBtn.addEventListener('click', () => {
+          setWaPopover(false);
+          openFormSection('demande-parent', 'parentFullName', null);
+        });
+      }
+      document.addEventListener('click', e => {
+        if (waPopover && !waPopover.hidden && waFloatWidget && !waFloatWidget.contains(e.target)) {
+          setWaPopover(false);
+        }
+      });
+      document.addEventListener('keydown', e => {
+        if (e.key === 'Escape' && waPopover && !waPopover.hidden) {
+          setWaPopover(false);
+        }
+      });
+
+      // Chargement des profils validés depuis Google Sheets au démarrage
+      loadVerifiedTutors();
+    })();
+  </script>
+</body>
+</html>
