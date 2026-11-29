@@ -672,33 +672,6 @@
     /* ======================================================================
        FORMULAIRES
        ====================================================================== */
-    .cad-selected-tutor {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      padding: 11px 13px;
-      margin-bottom: 14px;
-      border-radius: 10px;
-      background: var(--cad-emerald-100);
-      border: 1px solid #B7DEC9;
-      border-left: 4px solid var(--cad-cta);
-      font-size: 13.5px;
-      color: var(--cad-navy);
-    }
-
-    .cad-selected-tutor strong {
-      display: block;
-      font-size: 14px;
-      color: var(--cad-navy);
-    }
-
-    .cad-selected-tutor span {
-      display: block;
-      font-size: 12.5px;
-      color: var(--cad-emerald-700);
-    }
-
     .cad-clear-tutor {
       border: none;
       background: transparent;
@@ -783,93 +756,90 @@
       box-shadow: 0 0 0 3px rgba(15, 41, 66, 0.1);
     }
 
-    .cad-schedule-block {
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-      margin-top: 6px;
-      min-width: 0;
-      width: 100%;
-    }
-
-    .cad-schedule-block:first-of-type { margin-top: 2px; }
-
-    .cad-sub-label {
-      font-size: 12.5px;
-      font-weight: 600;
-      color: var(--cad-muted);
-    }
-
-    .cad-days-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 8px;
-      width: 100%;
-    }
-
-    .cad-moment-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 8px;
-      width: 100%;
-    }
-
-    .cad-slot-chip {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      min-width: 0;
-      width: 100%;
-      min-height: 44px;
-      padding: 9px 10px;
-      border: 1px solid var(--cad-border-strong);
-      border-radius: 10px;
-      background: #FFFFFF;
-      font-size: 14px;
-      font-weight: 500;
-      color: var(--cad-text);
-      cursor: pointer;
-    }
-
-    .cad-slot-chip span {
-      overflow: hidden;
-      text-overflow: ellipsis;
-      white-space: nowrap;
-    }
-
-    .cad-slot-compact {
-      min-height: 40px;
-      padding: 8px 10px;
-      font-size: 13.5px;
-    }
-
-    .cad-slot-chip:has(input:checked) {
-      border-color: var(--cad-cta);
-      background: var(--cad-emerald-100);
-      color: var(--cad-navy);
-      font-weight: 600;
-    }
-
-    .cad-slot-chip input[type="checkbox"] {
-      width: 17px;
-      height: 17px;
-      accent-color: var(--cad-cta);
-      margin: 0;
-      flex-shrink: 0;
-    }
-
-    .cad-time-fields {
+    .cad-slots-list {
       display: flex;
       flex-direction: column;
       gap: 10px;
+      margin-top: 6px;
+      width: 100%;
+    }
+
+    .cad-slot-item {
+      background: #F8FAFC;
+      border: 1px solid var(--cad-border);
+      border-radius: 12px;
+      padding: 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      min-width: 0;
+      width: 100%;
+    }
+
+    .cad-slot-item-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .cad-slot-item-title {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--cad-navy);
+    }
+
+    .cad-slot-item-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 8px;
+      width: 100%;
+    }
+
+    .cad-slot-item-grid select,
+    .cad-slot-item-grid input[type="text"] {
+      width: 100%;
+      min-width: 0;
+      min-height: 44px;
+      padding: 9px 11px;
+      border: 1px solid var(--cad-border-strong);
+      border-radius: 9px;
+      background: #FFFFFF;
+      font-family: inherit;
+      font-size: 16px;
+      color: var(--cad-text);
+    }
+
+    .cad-slot-item-grid select:focus,
+    .cad-slot-item-grid input[type="text"]:focus {
+      outline: none;
+      border-color: var(--cad-navy);
+      box-shadow: 0 0 0 3px rgba(15, 41, 66, 0.1);
+    }
+
+    .cad-add-slot-btn {
       margin-top: 10px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      width: 100%;
+      min-height: 42px;
+      padding: 9px 14px;
+      border-radius: 10px;
+      border: 1.5px dashed var(--cad-cta);
+      background: var(--cad-emerald-100);
+      color: var(--cad-emerald-700);
+      font-size: 13.5px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: background-color 0.15s ease, border-color 0.15s ease;
     }
 
-    .cad-time-fields:not(:has(.cad-time-field:not([hidden]))) {
-      display: none;
+    .cad-add-slot-btn:hover {
+      background: #D6EEE1;
+      border-color: var(--cad-cta-dark);
     }
-
-    .cad-time-field { margin-bottom: 0; }
 
     .cad-consent {
       display: flex;
@@ -943,6 +913,59 @@
       color: var(--cad-subtle);
       border-top: 1px solid var(--cad-border);
       background: #FFFFFF;
+    }
+
+    .cad-footer-legal {
+      margin-top: 8px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 6px 10px;
+    }
+
+    .cad-footer-link {
+      border: none;
+      background: transparent;
+      padding: 2px 4px;
+      font-family: inherit;
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--cad-subtle);
+      text-decoration: underline;
+      text-underline-offset: 2px;
+      cursor: pointer;
+    }
+
+    .cad-footer-link:hover {
+      color: var(--cad-navy);
+    }
+
+    .cad-legal-body {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      font-size: 13.5px;
+      color: var(--cad-muted);
+      line-height: 1.58;
+    }
+
+    .cad-legal-body h3 {
+      margin: 0 0 3px;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--cad-navy);
+    }
+
+    .cad-legal-body p {
+      margin: 0;
+    }
+
+    .cad-legal-body a {
+      color: var(--cad-navy);
+      font-weight: 600;
+      text-decoration: underline;
+      text-underline-offset: 2px;
     }
 
     /* Bouton WhatsApp flottant (demandes urgentes / parents pressés) */
@@ -1089,9 +1112,11 @@
         grid-template-columns: repeat(2, minmax(0, 1fr));
         gap: 12px;
       }
+    }
 
-      .cad-days-grid {
-        grid-template-columns: repeat(3, minmax(0, 1fr));
+    @media (min-width: 540px) {
+      .cad-slot-item-grid {
+        grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.55fr);
       }
     }
 
@@ -1147,10 +1172,6 @@
       .cad-card {
         padding: 26px 28px;
       }
-
-      .cad-days-grid {
-        grid-template-columns: repeat(4, minmax(0, 1fr));
-      }
     }
 
     @media (min-width: 980px) {
@@ -1170,10 +1191,10 @@
           <span>COURS À DOMICILE · Cotonou &amp; Abomey-Calavi</span>
         </div>
 
-        <h1>Un répétiteur de maison sérieux et vérifié pour votre enfant.</h1>
+        <h1>Trouvez un répétiteur de maison vérifié pour le primaire.</h1>
 
         <p class="cad-hero-lead">
-          Plateforme de mise en relation entre parents d'élèves et répétiteurs qualifiés sur tout Cotonou et tout Abomey-Calavi — un accompagnement sur mesure du CI au CM2, dans un cadre clair et rassurant.
+          Annuaire de mise en relation entre parents d'élèves et enseignants à domicile sur tout Cotonou et Abomey-Calavi (primaire, notamment CE2, CM1 et CM2). Chaque répétiteur indique son tarif dans sa présentation ; les matières (maths, français, éducation scientifique et technologique, etc.) et les modalités se discutent directement ensemble.
         </p>
 
         <div class="cad-hero-actions">
@@ -1198,20 +1219,19 @@
               </svg>
             </span>
             <div>
-              <strong>Répétiteurs vérifiés</strong>
-              <span>Chaque profil est contrôlé par notre équipe avant publication.</span>
+              <strong>Profils vérifiés</strong>
+              <span>Chaque enseignant est contrôlé par notre équipe avant publication.</span>
             </div>
           </li>
           <li class="cad-trust-item">
             <span class="cad-trust-icon" aria-hidden="true">
               <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="2" y="5" width="20" height="14" rx="2"/>
-                <line x1="2" y1="10" x2="22" y2="10"/>
+                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
               </svg>
             </span>
             <div>
-              <strong>Avance puis solde en fin de mois</strong>
-              <span>Un cadre financier clair et un point avant de reconduire.</span>
+              <strong>Tarifs et matières libres</strong>
+              <span>Tarif indicatif annoncé par l'enseignant ; matières et modalités discutées en direct.</span>
             </div>
           </li>
           <li class="cad-trust-item">
@@ -1222,8 +1242,8 @@
               </svg>
             </span>
             <div>
-              <strong>Suivi personnalisé</strong>
-              <span>Intervention à domicile sur tout Cotonou et tout Calavi.</span>
+              <strong>Cotonou &amp; Abomey-Calavi</strong>
+              <span>Focus primaire (notamment CE2, CM1, CM2) à votre domicile.</span>
             </div>
           </li>
         </ul>
@@ -1245,12 +1265,12 @@
         </div>
 
         <form id="parentForm" novalidate>
-          <div class="cad-selected-tutor" id="selectedTutorBanner" hidden>
-            <div>
-              <span>Répétiteur demandé</span>
-              <strong id="selectedTutorLabel"></strong>
-            </div>
-            <button type="button" class="cad-clear-tutor" id="clearSelectedTutor">Retirer</button>
+          <div class="cad-field">
+            <label for="requestedTutor">Répétiteur demandé</label>
+            <select id="requestedTutor" name="requestedTutor">
+              <option value="Demande générale">Aucun choix précis (demande générale)</option>
+            </select>
+            <span class="cad-hint" id="requestedTutorHint">Sélectionnez le répétiteur de votre choix (ou laissez « Aucun choix précis »). Si vous avez cliqué sur « Demander ce répétiteur » sous une fiche, votre choix est déjà pré-sélectionné.</span>
           </div>
 
           <div class="cad-field">
@@ -1287,121 +1307,33 @@
             <label for="childClass">Classe de l'enfant</label>
             <select id="childClass" required>
               <option value="">Choisir la classe</option>
-              <option value="CI">CI</option>
-              <option value="CP">CP</option>
-              <option value="CE1">CE1</option>
               <option value="CE2">CE2</option>
               <option value="CM1">CM1</option>
-              <option value="CM2">CM2 (Préparation CEP)</option>
+              <option value="CM2">CM2</option>
             </select>
-            <span class="cad-hint">Primaire ouvert actuellement — d'autres niveaux (collège, lycée, université) ouvriront bientôt.</span>
-          </div>
-
-          <div class="cad-field">
-            <label for="parentBudget">Budget mensuel envisagé</label>
-            <select id="parentBudget" required>
-              <option value="">Choisir un budget</option>
-              <option value="15 000 FCFA / mois">15 000 FCFA / mois</option>
-              <option value="25 000 FCFA / mois">25 000 FCFA / mois</option>
-              <option value="À préciser">À préciser</option>
-            </select>
-          </div>
-
-          <div class="cad-field" id="customBudgetField" hidden>
-            <label for="customBudget">Précisez votre budget (facultatif)</label>
-            <input type="text" id="customBudget" inputmode="numeric" placeholder="Ex. 20 000 FCFA / mois">
+            <span class="cad-hint">Classes actuellement ouvertes : CE2, CM1 et CM2 (Cotonou &amp; Abomey-Calavi).</span>
           </div>
 
           <fieldset class="cad-fieldset">
-            <legend class="cad-legend">Créneaux souhaités</legend>
+            <legend class="cad-legend">Disponibilités souhaitées (un ou plusieurs jours)</legend>
+            <span class="cad-hint">Choisissez un jour et écrivez librement la tranche horaire souhaitée, puis ajoutez autant d'autres jours que nécessaire (ex. Mercredi : 15h30 - 17h30, Samedi : 09h - 11h).</span>
 
-            <div class="cad-schedule-block">
-              <span class="cad-sub-label">Jours souhaités</span>
-              <div class="cad-days-grid">
-                <label class="cad-slot-chip cad-slot-compact">
-                  <input type="checkbox" name="parentDays" value="Lundi">
-                  <span>Lundi</span>
-                </label>
-                <label class="cad-slot-chip cad-slot-compact">
-                  <input type="checkbox" name="parentDays" value="Mardi">
-                  <span>Mardi</span>
-                </label>
-                <label class="cad-slot-chip cad-slot-compact">
-                  <input type="checkbox" name="parentDays" value="Mercredi">
-                  <span>Mercredi</span>
-                </label>
-                <label class="cad-slot-chip cad-slot-compact">
-                  <input type="checkbox" name="parentDays" value="Jeudi">
-                  <span>Jeudi</span>
-                </label>
-                <label class="cad-slot-chip cad-slot-compact">
-                  <input type="checkbox" name="parentDays" value="Vendredi">
-                  <span>Vendredi</span>
-                </label>
-                <label class="cad-slot-chip cad-slot-compact">
-                  <input type="checkbox" name="parentDays" value="Samedi">
-                  <span>Samedi</span>
-                </label>
-                <label class="cad-slot-chip cad-slot-compact">
-                  <input type="checkbox" name="parentDays" value="Dimanche">
-                  <span>Dimanche</span>
-                </label>
-              </div>
-            </div>
+            <div class="cad-slots-list" id="slotsContainer"></div>
 
-            <div class="cad-schedule-block">
-              <span class="cad-sub-label">Moment de la journée</span>
-              <div class="cad-moment-grid">
-                <label class="cad-slot-chip">
-                  <input type="checkbox" id="momentMatin" name="parentMoments" value="Matin">
-                  <span>Matin</span>
-                </label>
-                <label class="cad-slot-chip">
-                  <input type="checkbox" id="momentSoir" name="parentMoments" value="Soir">
-                  <span>Soir</span>
-                </label>
-              </div>
-            </div>
-
-            <div class="cad-time-fields">
-              <div class="cad-field cad-time-field" id="morningTimeField" hidden>
-                <label for="morningTime">Tranche horaire envisagée (Matin)</label>
-                <select id="morningTime">
-                  <option value="">Choisir une tranche horaire</option>
-                  <option value="07h00 - 09h00">07h00 - 09h00</option>
-                  <option value="08h00 - 10h00">08h00 - 10h00</option>
-                  <option value="08h30 - 10h30">08h30 - 10h30</option>
-                  <option value="09h00 - 11h00">09h00 - 11h00</option>
-                  <option value="09h30 - 11h30">09h30 - 11h30</option>
-                  <option value="10h00 - 12h00">10h00 - 12h00</option>
-                  <option value="10h30 - 12h30">10h30 - 12h30</option>
-                  <option value="Autre">Autre horaire (préciser)</option>
-                </select>
-                <input type="text" id="morningCustomTime" placeholder="Précisez l'horaire du matin (ex. 09h15 - 10h45)" style="margin-top:2px;" hidden>
-              </div>
-
-              <div class="cad-field cad-time-field" id="eveningTimeField" hidden>
-                <label for="eveningTime">Tranche horaire envisagée (Soir)</label>
-                <select id="eveningTime">
-                  <option value="">Choisir une tranche horaire</option>
-                  <option value="15h00 - 17h00">15h00 - 17h00</option>
-                  <option value="16h00 - 18h00">16h00 - 18h00</option>
-                  <option value="16h30 - 18h30">16h30 - 18h30</option>
-                  <option value="17h00 - 19h00">17h00 - 19h00</option>
-                  <option value="17h30 - 19h30">17h30 - 19h30</option>
-                  <option value="18h00 - 20h00">18h00 - 20h00</option>
-                  <option value="18h30 - 20h30">18h30 - 20h30</option>
-                  <option value="Autre">Autre horaire (préciser)</option>
-                </select>
-                <input type="text" id="eveningCustomTime" placeholder="Précisez l'horaire du soir (ex. 17h15 - 18h45)" style="margin-top:2px;" hidden>
-              </div>
-            </div>
+            <button type="button" class="cad-add-slot-btn" id="addSlotBtn">
+              <span>+ Ajouter un autre jour / créneau</span>
+            </button>
           </fieldset>
 
-          <label class="cad-consent" for="parentConsent">
-            <input type="checkbox" id="parentConsent" required>
-            <span>J'accepte le fonctionnement : avance sur le 1er mois, solde en fin de mois et point ensemble avant de poursuivre le mois suivant.</span>
-          </label>
+          <div class="cad-field">
+            <label for="parentMessage">Message / précisions (facultatif)</label>
+            <textarea
+              id="parentMessage"
+              rows="3"
+              style="min-height:92px;"
+              placeholder="Ex. Besoin particulier ou remarque utile. Les matières (maths, français, EST...) et modalités seront discutées directement avec l'enseignant."
+            ></textarea>
+          </div>
 
           <p class="cad-error" id="parentFormError" role="alert" hidden></p>
 
@@ -1460,20 +1392,21 @@
           </div>
 
           <div class="cad-field">
-            <label for="level">Classe / niveau enseigné (Primaire)</label>
+            <label for="level">Classe / niveau enseigné</label>
             <select id="level" required>
-              <option value="">Choisir un niveau du primaire</option>
-              <option value="Primaire — CI au CP">Primaire — CI au CP</option>
-              <option value="Primaire — CE1 au CE2">Primaire — CE1 au CE2</option>
-              <option value="Primaire — CM1 au CM2 (CEP)">Primaire — CM1 au CM2 (CEP)</option>
-              <option value="Primaire — Tout le primaire (CI au CM2)">Primaire — Tout le primaire (CI au CM2)</option>
+              <option value="">Choisir la classe</option>
+              <option value="CE2">CE2</option>
+              <option value="CM1">CM1</option>
+              <option value="CM2">CM2</option>
+              <option value="CE2, CM1 et CM2">CE2, CM1 et CM2</option>
             </select>
-            <span class="cad-hint">Inscriptions actuellement ouvertes pour le primaire (CI au CM2) — d'autres niveaux ouvriront bientôt.</span>
+            <span class="cad-hint">Classes actuellement ouvertes : CE2, CM1 et CM2.</span>
           </div>
 
           <div class="cad-field">
             <label for="rate">Tarif mensuel indicatif (FCFA)</label>
             <input type="text" id="rate" inputmode="numeric" placeholder="Ex. 25 000 FCFA" required>
+            <span class="cad-hint">Vous fixez librement votre tarif indicatif ; les modalités finales sont discutées directement avec le parent.</span>
           </div>
 
           <div class="cad-field">
@@ -1481,7 +1414,7 @@
             <textarea
               id="presentation"
               rows="6"
-              placeholder="Présentez-vous en quelques phrases : votre parcours, votre expérience avec les élèves, votre méthode de travail et vos disponibilités..."
+              placeholder="Présentez-vous en quelques phrases : votre parcours, les classes du primaire accompagnées (CE2, CM1, CM2...), les matières couvertes (maths, français, EST...), votre tarif indicatif et vos disponibilités..."
               required
             ></textarea>
           </div>
@@ -1529,23 +1462,23 @@
       <!-- SECTION COMMENT ÇA MARCHE (3 ÉTAPES) -->
       <section aria-labelledby="titre-etapes">
         <h2 class="cad-section-title" id="titre-etapes">Comment ça marche</h2>
-        <p class="cad-section-sub">Un parcours simple et encadré en 3 étapes pour les familles de Cotonou et d'Abomey-Calavi.</p>
+        <p class="cad-section-sub">Un annuaire simple et transparent pour mettre en relation parents et enseignants du primaire (CE2, CM1, CM2) à Cotonou et Abomey-Calavi.</p>
 
         <ol class="cad-steps-grid">
           <li class="cad-step-card">
             <span class="cad-step-num" aria-hidden="true">1</span>
-            <h3>Décrivez votre besoin</h3>
-            <p>Indiquez la classe de votre enfant (CI au CM2), votre quartier exact, votre budget mensuel et vos créneaux préférés.</p>
+            <h3>Choisissez votre accès</h3>
+            <p>Cliquez sur <strong>« Demander ce répétiteur »</strong> sous une fiche (le formulaire s'ouvre avec ce profil pré-sélectionné) ou ouvrez directement <strong>« Trouver un répétiteur »</strong> pour choisir le répétiteur voulu.</p>
           </li>
           <li class="cad-step-card">
             <span class="cad-step-num" aria-hidden="true">2</span>
-            <h3>Sélection d'un répétiteur vérifié</h3>
-            <p>Notre équipe effectue un suivi préalable, vous propose un profil contrôlé et valide le cadre (avance sur le 1er mois, solde en fin de mois).</p>
+            <h3>Transmission directe au répétiteur</h3>
+            <p>Votre demande est enregistrée et transmise au répétiteur demandé, qui vous recontacte directement par appel ou WhatsApp sous 24 heures maximum.</p>
           </li>
           <li class="cad-step-card">
             <span class="cad-step-num" aria-hidden="true">3</span>
-            <h3>Démarrage à domicile avec point mensuel</h3>
-            <p>Les cours commencent chez vous aux horaires convenus, avec un point d'étape ensemble avant de poursuivre le mois suivant.</p>
+            <h3>Accord libre entre parent et enseignant</h3>
+            <p>Vous discutez directement ensemble des matières (maths, français, éducation scientifique et technologique, etc.), des horaires et des modalités.</p>
           </li>
         </ol>
       </section>
@@ -1553,7 +1486,10 @@
       <!-- SECTION RÉPÉTITEURS VÉRIFIÉS (ALIMENTÉE EN GET PAR GOOGLE SHEETS) -->
       <section class="cad-card" id="repetiteurs" aria-labelledby="titre-repetiteurs">
         <div class="cad-head">
-          <h2 id="titre-repetiteurs">Répétiteurs vérifiés</h2>
+          <div class="cad-head-left">
+            <h2 id="titre-repetiteurs">Répétiteurs vérifiés</h2>
+            <p class="cad-section-sub" style="margin:0;">Chaque répétiteur précise son tarif indicatif et sa présentation. Cliquez sur « Demander ce répétiteur » sous une fiche ou ouvrez le formulaire pour choisir votre enseignant.</p>
+          </div>
           <span class="cad-badge" id="tutorsStatusBadge">Inscriptions en cours</span>
         </div>
 
@@ -1584,8 +1520,146 @@
     </main>
 
     <footer class="cad-footer">
-      <div class="cad-container">COURS À DOMICILE · Cotonou &amp; Abomey-Calavi, Bénin</div>
+      <div class="cad-container">
+        <div>COURS À DOMICILE · Cotonou &amp; Abomey-Calavi, Bénin</div>
+        <nav class="cad-footer-legal" aria-label="Informations légales">
+          <button type="button" class="cad-footer-link" data-open-legal="legalMentionsModal">Mentions légales</button>
+          <span aria-hidden="true">·</span>
+          <button type="button" class="cad-footer-link" data-open-legal="legalPrivacyModal">Confidentialité &amp; Conditions</button>
+          <span aria-hidden="true">·</span>
+          <button type="button" class="cad-footer-link" data-open-legal="legalCguModal">CGU</button>
+        </nav>
+      </div>
     </footer>
+
+    <!-- Fenêtre modale : Mentions légales -->
+    <div class="cad-modal-backdrop" id="legalMentionsModal" role="dialog" aria-modal="true" aria-labelledby="legalMentionsTitle" hidden>
+      <div class="cad-modal-card">
+        <div class="cad-head" style="margin-bottom:0;">
+          <div class="cad-head-left">
+            <span class="cad-badge">Informations légales</span>
+            <h2 id="legalMentionsTitle">Mentions légales</h2>
+          </div>
+          <button type="button" class="cad-close-btn" data-close-legal aria-label="Fermer les mentions légales">
+            <span>Fermer</span>
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
+        <div class="cad-legal-body">
+          <div>
+            <h3>Éditeur de la plateforme</h3>
+            <p>
+              La plateforme <strong>COURS À DOMICILE</strong> est éditée à titre non professionnel. Conformément aux dispositions de l'article 6-III-2 de la loi pour la confiance dans l'économie numérique (LCEN), les éléments d'identification personnelle de l'éditeur ont été communiqués à l'hébergeur.
+            </p>
+          </div>
+          <div>
+            <h3>Hébergement</h3>
+            <p>
+              Ce site est hébergé par <strong>Vercel Inc.</strong>, 440 N Barranca Ave #4133, Covina, CA 91723, États-Unis —
+              <a href="https://vercel.com" target="_blank" rel="noopener noreferrer">vercel.com</a>.
+            </p>
+          </div>
+          <div>
+            <h3>Contact</h3>
+            <p>
+              Pour toute question, signalement ou demande relative à la plateforme, vous pouvez écrire sur WhatsApp au
+              <a href="https://wa.me/22990467227" target="_blank" rel="noopener noreferrer">+229 90 46 72 27</a>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Fenêtre modale : Confidentialité & Conditions -->
+    <div class="cad-modal-backdrop" id="legalPrivacyModal" role="dialog" aria-modal="true" aria-labelledby="legalPrivacyTitle" hidden>
+      <div class="cad-modal-card">
+        <div class="cad-head" style="margin-bottom:0;">
+          <div class="cad-head-left">
+            <span class="cad-badge">Protection des données &amp; CGU</span>
+            <h2 id="legalPrivacyTitle">Confidentialité &amp; Conditions</h2>
+          </div>
+          <button type="button" class="cad-close-btn" data-close-legal aria-label="Fermer la politique de confidentialité">
+            <span>Fermer</span>
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
+        <div class="cad-legal-body">
+          <div>
+            <h3>Rôle de la plateforme et responsabilité</h3>
+            <p>
+              <strong>COURS À DOMICILE</strong> agit uniquement en tant qu'annuaire de mise en relation gratuite au démarrage entre parents d'élèves et répétiteurs indépendants à Cotonou et Abomey-Calavi. Il n'existe aucun lien de subordination entre la plateforme et les enseignants référencés ; la plateforme n'assume aucune responsabilité dans l'exécution, le déroulement, le contenu pédagogique ou les modalités financières des cours, qui relèvent exclusivement de l'accord direct entre le parent et le répétiteur.
+            </p>
+          </div>
+          <div>
+            <h3>Données collectées et finalité</h3>
+            <p>
+              Les informations saisies via les formulaires — nom, numéro de téléphone/WhatsApp, quartier, classe, disponibilités (et e-mail facultatif) pour les parents ; nom, numéro WhatsApp, e-mail, zone, niveau, tarif indicatif, présentation et photo pour les répétiteurs — servent exclusivement à la vérification des profils et à la mise en relation demandée.
+            </p>
+          </div>
+          <div>
+            <h3>Hébergement des données et non-revente</h3>
+            <p>
+              Les données collectées sont hébergées via <strong>Google Workspace</strong> (Google Sheets et Google Drive) pour le traitement des demandes. Elles ne sont jamais revendues, louées ni cédées à des tiers.
+            </p>
+          </div>
+          <div>
+            <h3>Vos droits (Loi n° 2017-20 du Bénin &amp; RGPD)</h3>
+            <p>
+              Conformément au Code du numérique en République du Bénin (Loi n° 2017-20) et au Règlement Général sur la Protection des Données (RGPD), vous pouvez demander la consultation, la rectification ou la suppression définitive de vos données à tout moment sur simple demande via WhatsApp au
+              <a href="https://wa.me/22990467227" target="_blank" rel="noopener noreferrer">+229 90 46 72 27</a>.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Fenêtre modale : Conditions Générales d'Utilisation (CGU) -->
+    <div class="cad-modal-backdrop" id="legalCguModal" role="dialog" aria-modal="true" aria-labelledby="legalCguTitle" hidden>
+      <div class="cad-modal-card">
+        <div class="cad-head" style="margin-bottom:0;">
+          <div class="cad-head-left">
+            <span class="cad-badge">Cadre d'utilisation</span>
+            <h2 id="legalCguTitle">Conditions Générales d'Utilisation</h2>
+          </div>
+          <button type="button" class="cad-close-btn" data-close-legal aria-label="Fermer les conditions générales d'utilisation">
+            <span>Fermer</span>
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
+        <div class="cad-legal-body">
+          <div>
+            <h3>1. Rôle limité d'intermédiaire</h3>
+            <p>
+              La plateforme <strong>COURS À DOMICILE</strong> agit exclusivement comme annuaire de mise en relation entre parents d'élèves et répétiteurs indépendants à Cotonou et Abomey-Calavi. Elle n'est ni employeur, ni mandataire, ni organisme de formation.
+            </p>
+          </div>
+          <div>
+            <h3>2. Mise en relation et liberté contractuelle</h3>
+            <p>
+              La mise en relation est gratuite pour les parents au démarrage. Les matières, horaires, tarifs définitifs et modalités de paiement sont négociés et conclus directement et librement entre le parent et le répétiteur.
+            </p>
+          </div>
+          <div>
+            <h3>3. Vérification déclarative et limitation de responsabilité</h3>
+            <p>
+              La plateforme contrôle les profils avant publication, mais ne garantit ni l'exécution pédagogique des séances ni les résultats scolaires. Elle décline toute responsabilité en cas de litige, retard ou incident lié à la relation privée entre le parent et le répétiteur.
+            </p>
+          </div>
+          <div>
+            <h3>4. Sécurité des mineurs et cadre à domicile</h3>
+            <p>
+              Les séances ayant lieu au domicile familial pour des élèves mineurs (primaire), elles relèvent de la vigilance et de la responsabilité parentale. Les parents doivent vérifier l'identité du répétiteur lors de la première rencontre.
+            </p>
+          </div>
+          <div>
+            <h3>5. Engagements, modération et propriété intellectuelle</h3>
+            <p>
+              Chaque utilisateur s'engage à fournir des informations exactes. La plateforme se réserve le droit de refuser, suspendre ou retirer sans préavis tout profil ou toute demande non conforme ou abusif. Les contenus, textes et éléments de la charte du site demeurent protégés au titre de la propriété intellectuelle.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
 
     <!-- Fenêtre modale de lecture complète de la présentation -->
     <div class="cad-modal-backdrop" id="tutorDetailModal" role="dialog" aria-modal="true" aria-labelledby="modalTutorName" hidden>
@@ -1666,25 +1740,15 @@
       const tutorsStatusBadge = document.getElementById('tutorsStatusBadge');
 
       const parentForm = document.getElementById('parentForm');
-      const selectedTutorBanner = document.getElementById('selectedTutorBanner');
-      const selectedTutorLabel = document.getElementById('selectedTutorLabel');
-      const clearSelectedTutorBtn = document.getElementById('clearSelectedTutor');
+      const requestedTutorSelect = document.getElementById('requestedTutor');
       const parentFormError = document.getElementById('parentFormError');
       const parentConfirmationBox = document.getElementById('parentConfirmationBox');
       const parentConfirmationText = document.getElementById('parentConfirmationText');
       const newParentRequestBtn = document.getElementById('newParentRequestBtn');
       const parentCitySelect = document.getElementById('parentCity');
-      const parentBudget = document.getElementById('parentBudget');
-      const customBudgetField = document.getElementById('customBudgetField');
-      const customBudget = document.getElementById('customBudget');
-      const momentMatin = document.getElementById('momentMatin');
-      const momentSoir = document.getElementById('momentSoir');
-      const morningTimeField = document.getElementById('morningTimeField');
-      const eveningTimeField = document.getElementById('eveningTimeField');
-      const morningTimeInput = document.getElementById('morningTime');
-      const eveningTimeInput = document.getElementById('eveningTime');
-      const morningCustomTime = document.getElementById('morningCustomTime');
-      const eveningCustomTime = document.getElementById('eveningCustomTime');
+      const parentMessageInput = document.getElementById('parentMessage');
+      const slotsContainer = document.getElementById('slotsContainer');
+      const addSlotBtn = document.getElementById('addSlotBtn');
 
       const profileForm = document.getElementById('profileForm');
       const formError = document.getElementById('formError');
@@ -1693,23 +1757,62 @@
       const newProfileBtn = document.getElementById('newProfileBtn');
 
       let loadedTutors = [];
-      let selectedTutor = null;
 
-      function setSelectedTutor(tutor) {
-        selectedTutor = tutor || null;
-        if (selectedTutor && selectedTutorBanner && selectedTutorLabel) {
-          const shortName = formatDisplayName(selectedTutor.fullName || selectedTutor.name || '');
-          const levelPart = selectedTutor.level ? ` · ${selectedTutor.level}` : '';
-          selectedTutorLabel.textContent = `${shortName}${levelPart}`;
-          selectedTutorBanner.hidden = false;
-        } else if (selectedTutorBanner) {
-          selectedTutorBanner.hidden = true;
-          if (selectedTutorLabel) selectedTutorLabel.textContent = '';
+      function populateRequestedTutorSelect(list) {
+        if (!requestedTutorSelect) return;
+        const previousVal = requestedTutorSelect.value;
+        requestedTutorSelect.innerHTML = '';
+
+        const defaultOpt = document.createElement('option');
+        defaultOpt.value = 'Demande générale';
+        defaultOpt.textContent =
+          Array.isArray(list) && list.length > 0
+            ? 'Aucun choix précis (demande générale)'
+            : 'Aucun profil publié pour l’instant (demande générale)';
+        requestedTutorSelect.appendChild(defaultOpt);
+
+        if (Array.isArray(list)) {
+          list.forEach(tutor => {
+            const rawName = String(tutor.fullName || tutor.name || '').trim();
+            if (!rawName) return;
+            const shortName = formatDisplayName(rawName);
+            const city = String(tutor.city || '').trim();
+            const level = String(tutor.level || '').trim();
+            const meta = [city, level].filter(Boolean).join(' · ');
+
+            const opt = document.createElement('option');
+            opt.value = rawName;
+            opt.textContent = meta ? `${shortName} — ${meta}` : shortName;
+            requestedTutorSelect.appendChild(opt);
+          });
+        }
+
+        if (previousVal && Array.from(requestedTutorSelect.options).some(o => o.value === previousVal)) {
+          requestedTutorSelect.value = previousVal;
+        } else {
+          requestedTutorSelect.value = 'Demande générale';
         }
       }
 
-      if (clearSelectedTutorBtn) {
-        clearSelectedTutorBtn.addEventListener('click', () => setSelectedTutor(null));
+      function selectTutorInForm(tutorObj) {
+        if (!requestedTutorSelect) return;
+        if (!tutorObj) {
+          requestedTutorSelect.value = 'Demande générale';
+          return;
+        }
+        const rawName = String(tutorObj.fullName || tutorObj.name || '').trim();
+        if (!rawName) {
+          requestedTutorSelect.value = 'Demande générale';
+          return;
+        }
+        const exists = Array.from(requestedTutorSelect.options).some(o => o.value === rawName);
+        if (!exists) {
+          const opt = document.createElement('option');
+          opt.value = rawName;
+          opt.textContent = formatDisplayName(rawName);
+          requestedTutorSelect.appendChild(opt);
+        }
+        requestedTutorSelect.value = rawName;
       }
 
       function showParentForm() {
@@ -1729,7 +1832,7 @@
           parentSection.hidden = false;
           profileSection.hidden = true;
           showParentForm();
-          setSelectedTutor(tutorObj || null);
+          selectTutorInForm(tutorObj || null);
 
           if (parentCitySelect) {
             const rawCity = tutorObj && tutorObj.city ? String(tutorObj.city).toLowerCase() : '';
@@ -1757,8 +1860,9 @@
           el.classList.add('is-highlighted');
           setTimeout(() => el.classList.remove('is-highlighted'), 1200);
         }
-        if (focusId) {
-          const inp = document.getElementById(focusId);
+        const resolvedFocusId = targetId === 'demande-parent' && tutorObj ? 'requestedTutor' : focusId;
+        if (resolvedFocusId) {
+          const inp = document.getElementById(resolvedFocusId);
           if (inp) setTimeout(() => inp.focus({ preventScroll: true }), 350);
         }
       }
@@ -1817,6 +1921,7 @@
 
       function renderVerifiedTutors(list) {
         loadedTutors = Array.isArray(list) ? list : [];
+        populateRequestedTutorSelect(loadedTutors);
 
         if (loadedTutors.length === 0) {
           tutorsList.hidden = true;
@@ -1964,43 +2069,73 @@
         return `${cleaned} FCFA`;
       }
 
-      parentBudget.addEventListener('change', () => {
-        const isCustom = parentBudget.value === 'À préciser';
-        customBudgetField.hidden = !isCustom;
-        if (!isCustom) customBudget.value = '';
-      });
+      const DAYS_LIST = ['Lundi', 'Mardi', 'Mercredi', 'Jeudi', 'Vendredi', 'Samedi', 'Dimanche'];
 
-      momentMatin.addEventListener('change', () => {
-        morningTimeField.hidden = !momentMatin.checked;
-        if (!momentMatin.checked) {
-          morningTimeInput.value = '';
-          morningCustomTime.value = '';
-          morningCustomTime.hidden = true;
+      function refreshSlotHeaders() {
+        if (!slotsContainer) return;
+        const rows = Array.from(slotsContainer.querySelectorAll('.cad-slot-item'));
+        rows.forEach((row, idx) => {
+          const title = row.querySelector('.cad-slot-item-title');
+          const removeBtn = row.querySelector('[data-remove-slot]');
+          if (title) title.textContent = `Créneau ${idx + 1}`;
+          if (removeBtn) removeBtn.hidden = rows.length <= 1;
+        });
+        if (addSlotBtn) {
+          addSlotBtn.hidden = rows.length >= 7;
         }
-      });
+      }
 
-      momentSoir.addEventListener('change', () => {
-        eveningTimeField.hidden = !momentSoir.checked;
-        if (!momentSoir.checked) {
-          eveningTimeInput.value = '';
-          eveningCustomTime.value = '';
-          eveningCustomTime.hidden = true;
+      function addSlotRow(focusNew) {
+        if (!slotsContainer) return;
+        if (slotsContainer.querySelectorAll('.cad-slot-item').length >= 7) return;
+
+        const item = document.createElement('div');
+        item.className = 'cad-slot-item';
+        item.innerHTML = `
+          <div class="cad-slot-item-head">
+            <span class="cad-slot-item-title">Créneau</span>
+            <button type="button" class="cad-clear-tutor" data-remove-slot hidden>Retirer</button>
+          </div>
+          <div class="cad-slot-item-grid">
+            <select data-slot-day aria-label="Jour souhaité">
+              <option value="">Choisir le jour</option>
+              ${DAYS_LIST.map(d => `<option value="${d}">${d}</option>`).join('')}
+            </select>
+            <input
+              type="text"
+              data-slot-time
+              aria-label="Tranche horaire souhaitée"
+              placeholder="Horaire souhaité (ex. 16h30 - 18h30 ou 09h - 11h)"
+            >
+          </div>
+        `;
+
+        const removeBtn = item.querySelector('[data-remove-slot]');
+        removeBtn.addEventListener('click', () => {
+          item.remove();
+          refreshSlotHeaders();
+        });
+
+        slotsContainer.appendChild(item);
+        refreshSlotHeaders();
+
+        if (focusNew) {
+          const daySel = item.querySelector('[data-slot-day]');
+          if (daySel) daySel.focus();
         }
-      });
+      }
 
-      morningTimeInput.addEventListener('change', () => {
-        const isOther = morningTimeInput.value === 'Autre';
-        morningCustomTime.hidden = !isOther;
-        if (isOther) morningCustomTime.focus();
-        else morningCustomTime.value = '';
-      });
+      function resetSlots() {
+        if (!slotsContainer) return;
+        slotsContainer.innerHTML = '';
+        addSlotRow(false);
+      }
 
-      eveningTimeInput.addEventListener('change', () => {
-        const isOther = eveningTimeInput.value === 'Autre';
-        eveningCustomTime.hidden = !isOther;
-        if (isOther) eveningCustomTime.focus();
-        else eveningCustomTime.value = '';
-      });
+      if (addSlotBtn) {
+        addSlotBtn.addEventListener('click', () => addSlotRow(true));
+      }
+
+      resetSlots();
 
       async function sendToWebhook(payload) {
         await fetch(WEBHOOK_URL, {
@@ -2028,19 +2163,10 @@
         const city = document.getElementById('parentCity').value;
         const dist = document.getElementById('parentDistrict').value.trim();
         const cls = document.getElementById('childClass').value;
-        const budgetChoice = parentBudget.value;
-        const customVal = customBudget.value.trim();
-        const days = Array.from(parentForm.querySelectorAll('input[name="parentDays"]:checked')).map(i => i.value);
-        const isMatin = momentMatin.checked;
-        const isSoir = momentSoir.checked;
-        const morningSel = morningTimeInput.value;
-        const eveningSel = eveningTimeInput.value;
-        const morningVal = morningSel === 'Autre' ? morningCustomTime.value.trim() : morningSel;
-        const eveningVal = eveningSel === 'Autre' ? eveningCustomTime.value.trim() : eveningSel;
-        const consent = document.getElementById('parentConsent').checked;
+        const parentMessage = parentMessageInput ? parentMessageInput.value.trim() : '';
 
-        if (!name || !phone || !city || !dist || !cls || !budgetChoice) {
-          parentFormError.textContent = 'Merci de renseigner votre nom, téléphone, ville, quartier exact, classe de l’enfant et budget.';
+        if (!name || !phone || !city || !dist || !cls) {
+          parentFormError.textContent = 'Merci de renseigner votre nom, téléphone, ville, quartier exact et classe de l’enfant.';
           parentFormError.hidden = false;
           return;
         }
@@ -2050,40 +2176,40 @@
           document.getElementById('parentEmail').focus();
           return;
         }
-        if (days.length === 0) {
-          parentFormError.textContent = 'Merci de sélectionner au moins un jour souhaité.';
-          parentFormError.hidden = false;
-          return;
+
+        const slotRows = Array.from(slotsContainer ? slotsContainer.querySelectorAll('.cad-slot-item') : []);
+        const validSlots = [];
+
+        for (let i = 0; i < slotRows.length; i++) {
+          const row = slotRows[i];
+          const daySel = row.querySelector('[data-slot-day]');
+          const timeInput = row.querySelector('[data-slot-time]');
+
+          const dayVal = daySel ? daySel.value : '';
+          const finalTime = timeInput ? timeInput.value.trim() : '';
+
+          if (!dayVal || !finalTime) {
+            const labelNum = slotRows.length > 1 ? ` n°${i + 1}` : '';
+            parentFormError.textContent = `Merci de compléter le créneau${labelNum} (jour et tranche horaire souhaitée)${slotRows.length > 1 ? ' ou de le retirer.' : '.'}`;
+            parentFormError.hidden = false;
+            if (!dayVal && daySel) daySel.focus();
+            else if (timeInput) timeInput.focus();
+            return;
+          }
+
+          validSlots.push({ day: dayVal, time: finalTime });
         }
-        if (!isMatin && !isSoir) {
-          parentFormError.textContent = 'Merci de choisir au moins un moment de la journée (Matin ou Soir).';
-          parentFormError.hidden = false;
-          return;
-        }
-        if (isMatin && !morningVal) {
-          parentFormError.textContent = 'Merci de choisir ou préciser la tranche horaire souhaitée pour le matin.';
-          parentFormError.hidden = false;
-          (morningSel === 'Autre' ? morningCustomTime : morningTimeInput).focus();
-          return;
-        }
-        if (isSoir && !eveningVal) {
-          parentFormError.textContent = 'Merci de choisir ou préciser la tranche horaire souhaitée pour le soir.';
-          parentFormError.hidden = false;
-          (eveningSel === 'Autre' ? eveningCustomTime : eveningTimeInput).focus();
-          return;
-        }
-        if (!consent) {
-          parentFormError.textContent = 'Merci de cocher la case d’acceptation du fonctionnement avant de valider votre demande.';
+
+        if (validSlots.length === 0) {
+          parentFormError.textContent = 'Merci d’ajouter au moins un jour et une tranche horaire.';
           parentFormError.hidden = false;
           return;
         }
 
         parentFormError.hidden = true;
         const cityLabel = city === 'Calavi' ? 'Calavi (Abomey-Calavi)' : city;
-        const budgetLabel = budgetChoice === 'À préciser' && customVal ? `${formatRate(customVal)} / mois` : budgetChoice;
-        const scheduleParts = [];
-        if (isMatin) scheduleParts.push(`Matin (${morningVal})`);
-        if (isSoir) scheduleParts.push(`Soir (${eveningVal})`);
+        const uniqueDays = Array.from(new Set(validSlots.map(s => s.day)));
+        const detailedSchedule = validSlots.map(s => `${s.day} : ${s.time}`).join(' | ');
 
         const originalBtnText = submitBtn ? submitBtn.textContent : '';
         if (submitBtn) {
@@ -2091,11 +2217,13 @@
           submitBtn.textContent = 'Envoi en cours...';
         }
 
-        const requestedTutorName = selectedTutor
-          ? (selectedTutor.fullName || selectedTutor.name || '').trim()
+        const requestedTutorVal = requestedTutorSelect
+          ? String(requestedTutorSelect.value || '').trim()
           : '';
-        const requestedTutorShort = requestedTutorName
-          ? formatDisplayName(requestedTutorName)
+        const hasSpecificTutor =
+          Boolean(requestedTutorVal) && requestedTutorVal !== 'Demande générale';
+        const requestedTutorShort = hasSpecificTutor
+          ? formatDisplayName(requestedTutorVal)
           : '';
 
         try {
@@ -2107,19 +2235,20 @@
             city: cityLabel,
             district: dist,
             childClass: cls,
-            budget: budgetLabel,
-            days: days.join(', '),
-            schedule: scheduleParts.join(' et '),
+            budget: parentMessage || 'À discuter avec l’enseignant',
+            message: parentMessage,
+            days: uniqueDays.join(', '),
+            schedule: detailedSchedule,
             consent: true,
-            requestedTutor: requestedTutorName || 'Demande générale',
+            requestedTutor: hasSpecificTutor ? requestedTutorVal : 'Demande générale',
           });
 
-          const tutorNote = requestedTutorShort
-            ? ` (répétiteur souhaité : ${requestedTutorShort})`
-            : '';
+          const targetSentence = hasSpecificTutor
+            ? `transmise à ${requestedTutorShort}, qui vous recontactera directement par appel ou WhatsApp sous 24 heures maximum au ${phone}.`
+            : `transmise au répétiteur vérifié correspondant à votre zone, qui vous recontactera directement par appel ou WhatsApp sous 24 heures maximum au ${phone}.`;
 
           parentConfirmationText.textContent =
-            `Merci ${name}. Votre demande pour un élève en ${cls}${tutorNote} (${dist}, ${cityLabel} · Jours : ${days.join(', ')} · Horaires : ${scheduleParts.join(' et ')} · budget : ${budgetLabel}) a bien été transmise. Un suivi est effectué par notre équipe au ${phone} avant toute mise en relation.`;
+            `Merci ${name}. Votre demande pour un élève en ${cls} (${dist}, ${cityLabel} · Créneaux : ${detailedSchedule}) est bien enregistrée et ${targetSentence}`;
           parentForm.hidden = true;
           parentConfirmationBox.hidden = false;
         } catch (_err) {
@@ -2135,14 +2264,10 @@
 
       newParentRequestBtn.addEventListener('click', () => {
         parentForm.reset();
-        setSelectedTutor(null);
-        customBudgetField.hidden = true;
-        morningTimeField.hidden = true;
-        eveningTimeField.hidden = true;
-        morningCustomTime.hidden = true;
-        eveningCustomTime.hidden = true;
+        if (requestedTutorSelect) requestedTutorSelect.value = 'Demande générale';
+        resetSlots();
         showParentForm();
-        document.getElementById('parentFullName').focus();
+        if (requestedTutorSelect) requestedTutorSelect.focus();
       });
 
       const tutorPhotoInput = document.getElementById('tutorPhoto');
@@ -2343,7 +2468,49 @@
         }
       });
 
-      // Chargement des profils validés depuis Google Sheets au démarrage
+      // Modales légales (Mentions légales, Confidentialité & CGU)
+      const legalModals = [
+        document.getElementById('legalMentionsModal'),
+        document.getElementById('legalPrivacyModal'),
+        document.getElementById('legalCguModal'),
+      ].filter(Boolean);
+
+      function closeAllLegalModals() {
+        legalModals.forEach(modal => {
+          modal.hidden = true;
+        });
+      }
+
+      document.querySelectorAll('[data-open-legal]').forEach(btn => {
+        btn.addEventListener('click', () => {
+          const targetId = btn.getAttribute('data-open-legal');
+          const targetModal = targetId ? document.getElementById(targetId) : null;
+          if (!targetModal) return;
+          closeAllLegalModals();
+          targetModal.hidden = false;
+        });
+      });
+
+      legalModals.forEach(modal => {
+        modal.addEventListener('click', e => {
+          if (e.target === modal) modal.hidden = true;
+        });
+        const closeBtn = modal.querySelector('[data-close-legal]');
+        if (closeBtn) {
+          closeBtn.addEventListener('click', () => {
+            modal.hidden = true;
+          });
+        }
+      });
+
+      document.addEventListener('keydown', e => {
+        if (e.key === 'Escape') {
+          closeAllLegalModals();
+        }
+      });
+
+      // Initialisation du sélecteur et chargement des profils validés depuis Google Sheets
+      populateRequestedTutorSelect([]);
       loadVerifiedTutors();
     })();
   </script>
